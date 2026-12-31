@@ -1,0 +1,84 @@
+{
+ "labels": [
+  {
+   "corpus": "tigerbeetle",
+   "path": "src/tigerbeetle/inspect.zig",
+   "reproduces": true,
+   "row": 1404,
+   "rule": "TS001",
+   "verdict": "true"
+  },
+  {
+   "corpus": "tigerbeetle",
+   "path": "src/io/linux.zig",
+   "reproduces": true,
+   "row": 1028,
+   "rule": "TS003",
+   "verdict": "true"
+  },
+  {
+   "corpus": "tigerbeetle",
+   "path": "src/io/windows.zig",
+   "reproduces": true,
+   "row": 907,
+   "rule": "TS003",
+   "verdict": "true"
+  },
+  {
+   "corpus": "tigerbeetle",
+   "path": "src/io/linux.zig",
+   "reproduces": true,
+   "row": 132,
+   "rule": "TS006",
+   "verdict": "true"
+  },
+  {
+   "corpus": "tigerbeetle",
+   "path": "src/clients/go/go_bindings.zig",
+   "reproduces": false,
+   "row": 277,
+   "rule": "TS008",
+   "verdict": "false"
+  },
+  {
+   "corpus": "tigerbeetle",
+   "path": "src/scripts/cfo.zig",
+   "reproduces": true,
+   "row": 459,
+   "rule": "TS008",
+   "verdict": "true"
+  },
+  {
+   "corpus": "tigerbeetle",
+   "path": "src/scripts/cfo.zig",
+   "reproduces": true,
+   "row": 1045,
+   "rule": "TS025",
+   "verdict": "true"
+  },
+  {
+   "corpus": "tigerbeetle",
+   "path": "src/vsr.zig",
+   "reproduces": true,
+   "row": 865,
+   "rule": "TS025",
+   "verdict": "true"
+  },
+  {
+   "corpus": "tigerbeetle",
+   "path": "src/io/windows.zig",
+   "reproduces": true,
+   "row": 816,
+   "rule": "TS030",
+   "verdict": "true"
+  },
+  {
+   "corpus": "tigerbeetle",
+   "path": "src/io/windows.zig",
+   "reproduces": true,
+   "row": 1526,
+   "rule": "TS030",
+   "verdict": "true"
+  }
+ ]
+}

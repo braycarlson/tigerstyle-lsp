@@ -1,0 +1,13 @@
+TS027 explicit-sized-types
+
+A type spells its width, so the same program runs the same way on a smaller target.
+
+languages: go odin rust zig
+severity: warning
+default: opt-in
+group: stable
+javascript: JavaScript does not have integer types with a fixed size. A number is a 64-bit float and a bigint has arbitrary precision.
+python: Python does not have integer types with a fixed size. An integer has arbitrary precision.
+typescript: TypeScript does not have integer types with a fixed size. A number is a 64-bit float and a bigint has arbitrary precision.
+
+TigerStyle: "Use explicitly-sized types like `u32` for everything, avoid architecture-specific `usize`."

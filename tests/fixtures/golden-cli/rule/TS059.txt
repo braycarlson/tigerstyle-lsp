@@ -1,0 +1,16 @@
+TS059 large-value-parameter
+
+A parameter larger than 16 bytes passed by value copies on every call; pass it as `*const` when no copy is needed.
+
+languages: zig
+severity: warning
+default: opt-in
+group: stable
+go: The limit of 16 bytes does not apply to Go.
+javascript: JavaScript does not copy objects when they are passed to a function.
+odin: Odin passes large parameters by pointer.
+python: Python does not copy objects when they are passed to a function.
+rust: The limit of 16 bytes does not apply to Rust.
+typescript: TypeScript does not copy objects when they are passed to a function.
+
+TigerStyle: "If you don't mean a function argument to be copied when passed by value, and if the argument type is more than 16 bytes, then pass the argument as `*const`."

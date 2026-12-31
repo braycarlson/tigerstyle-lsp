@@ -1,0 +1,14 @@
+TS062 django-unordered-slice
+
+Slicing or paginating an unordered Django queryset returns rows in an arbitrary database order; call order_by() first.
+
+languages: python
+severity: warning
+default: on
+group: stable
+go: Django is a Python framework.
+javascript: Django is a Python framework.
+odin: Django is a Python framework.
+rust: Django is a Python framework.
+typescript: Django is a Python framework.
+zig: Django is a Python framework.

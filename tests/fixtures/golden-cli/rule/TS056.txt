@@ -1,0 +1,13 @@
+TS056 bounded-queues
+
+A queue carries a fixed capacity, so a producer that outruns its consumer fails at the bound rather than growing without limit.
+
+languages: odin python rust zig
+severity: warning
+default: opt-in
+group: stable
+go: A Go channel always has a fixed capacity.
+javascript: JavaScript does not have a queue type. An array that is used as a queue is reported by TS016.
+typescript: TypeScript does not have a queue type. An array that is used as a queue is reported by TS016.
+
+TigerStyle: "Put a limit on everything [...] For example, all loops and all queues must have a fixed upper bound to prevent infinite loops or tail latency spikes."

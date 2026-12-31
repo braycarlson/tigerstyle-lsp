@@ -1,0 +1,14 @@
+TS046 allocation-grouping
+
+An allocation and the defer that releases it sit together, set off by blank lines, so a missing defer is visible.
+
+languages: go odin zig
+severity: info
+default: opt-in
+group: stable
+javascript: JavaScript does not have a defer statement. Memory is released by the garbage collector.
+python: Python does not have a defer statement. Memory is released by reference counting.
+rust: Rust does not have a defer statement. Memory is released when its owner is dropped.
+typescript: TypeScript does not have a defer statement. Memory is released by the garbage collector.
+
+TigerStyle: "Use newlines to **group resource allocation and deallocation**, i.e. before the resource allocation and after the corresponding `defer` statement, to make leaks easier to spot."

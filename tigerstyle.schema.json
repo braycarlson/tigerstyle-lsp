@@ -1,0 +1,963 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "tigerstyle.toml",
+  "type": "object",
+  "additionalProperties": false,
+  "$defs": {
+    "language_override": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "assertions_per_function_min": {
+          "$ref": "#/$defs/limit",
+          "description": "The minimum average number of assertions per function in a file.",
+          "default": 2
+        },
+        "assertions-per-function-min": {
+          "$ref": "#/$defs/limit",
+          "description": "The minimum average number of assertions per function in a file.",
+          "default": 2
+        },
+        "declaration_distance_max": {
+          "$ref": "#/$defs/limit",
+          "description": "The maximum number of statements between a declaration and its first use.",
+          "default": 5
+        },
+        "declaration-distance-max": {
+          "$ref": "#/$defs/limit",
+          "description": "The maximum number of statements between a declaration and its first use.",
+          "default": 5
+        },
+        "else_if_chain_max": {
+          "$ref": "#/$defs/limit",
+          "description": "The maximum number of branches in an else-if chain.",
+          "default": 3
+        },
+        "else-if-chain-max": {
+          "$ref": "#/$defs/limit",
+          "description": "The maximum number of branches in an else-if chain.",
+          "default": 3
+        },
+        "extend_select": {
+          "$ref": "#/$defs/selectors",
+          "description": "Additional rules to enable, besides the default set."
+        },
+        "extend-select": {
+          "$ref": "#/$defs/selectors",
+          "description": "Additional rules to enable, besides the default set."
+        },
+        "function_lines_max": {
+          "$ref": "#/$defs/limit",
+          "description": "The maximum number of lines in a function.",
+          "default": 70
+        },
+        "function-lines-max": {
+          "$ref": "#/$defs/limit",
+          "description": "The maximum number of lines in a function.",
+          "default": 70
+        },
+        "ignore": {
+          "$ref": "#/$defs/selectors",
+          "description": "The rules to disable. If a rule also matches select or extend_select, the more specific selector is used. If both are equally specific, the rule is disabled. A select in a child configuration, in a language block or on the command line clears the inherited ignore entries."
+        },
+        "line_length_max": {
+          "$ref": "#/$defs/limit",
+          "description": "The maximum number of columns in a line.",
+          "default": 100
+        },
+        "line-length-max": {
+          "$ref": "#/$defs/limit",
+          "description": "The maximum number of columns in a line.",
+          "default": 100
+        },
+        "nesting_depth_max": {
+          "$ref": "#/$defs/limit",
+          "description": "The maximum nesting depth of a block in a function.",
+          "default": 4
+        },
+        "nesting-depth-max": {
+          "$ref": "#/$defs/limit",
+          "description": "The maximum nesting depth of a block in a function.",
+          "default": 4
+        },
+        "parameters_max": {
+          "$ref": "#/$defs/limit",
+          "description": "The maximum number of parameters of a function.",
+          "default": 7
+        },
+        "parameters-max": {
+          "$ref": "#/$defs/limit",
+          "description": "The maximum number of parameters of a function.",
+          "default": 7
+        },
+        "select": {
+          "$ref": "#/$defs/selectors",
+          "description": "The rules to enable. They replace the default set."
+        },
+        "severity": {
+          "$ref": "#/$defs/severity_map",
+          "description": "The severity of individual rules."
+        }
+      }
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 4294967295
+    },
+    "non_empty_string": {
+      "type": "string",
+      "minLength": 1
+    },
+    "non_empty_strings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/non_empty_string"
+      }
+    },
+    "per_file_ignores_map": {
+      "type": "object",
+      "propertyNames": {
+        "minLength": 1
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/selectors"
+      }
+    },
+    "required_version_string": {
+      "type": "string",
+      "pattern": "^\\s*(((==|!=)\\s*[0-9]+(\\.[0-9]+)*(\\.\\*)?|(>=|<=|~=|>|<|\\^|=)?\\s*[0-9]+(\\.[0-9]+)*))?\\s*(,\\s*(((==|!=)\\s*[0-9]+(\\.[0-9]+)*(\\.\\*)?|(>=|<=|~=|>|<|\\^|=)?\\s*[0-9]+(\\.[0-9]+)*))?\\s*){0,15}$"
+    },
+    "selector": {
+      "type": "string",
+      "enum": [
+        "ALL",
+        "T",
+        "TS",
+        "TS0",
+        "TS00",
+        "TS001",
+        "TS002",
+        "TS003",
+        "TS004",
+        "TS005",
+        "TS006",
+        "TS007",
+        "TS008",
+        "TS009",
+        "TS01",
+        "TS010",
+        "TS011",
+        "TS012",
+        "TS013",
+        "TS014",
+        "TS015",
+        "TS016",
+        "TS017",
+        "TS018",
+        "TS019",
+        "TS02",
+        "TS020",
+        "TS021",
+        "TS022",
+        "TS023",
+        "TS024",
+        "TS025",
+        "TS026",
+        "TS027",
+        "TS028",
+        "TS029",
+        "TS03",
+        "TS030",
+        "TS031",
+        "TS032",
+        "TS033",
+        "TS034",
+        "TS035",
+        "TS036",
+        "TS037",
+        "TS038",
+        "TS039",
+        "TS04",
+        "TS040",
+        "TS041",
+        "TS042",
+        "TS043",
+        "TS044",
+        "TS045",
+        "TS046",
+        "TS047",
+        "TS048",
+        "TS049",
+        "TS05",
+        "TS050",
+        "TS051",
+        "TS052",
+        "TS053",
+        "TS054",
+        "TS055",
+        "TS056",
+        "TS057",
+        "TS058",
+        "TS059",
+        "TS06",
+        "TS060",
+        "TS061",
+        "TS062",
+        "TS063",
+        "acronym-case",
+        "allocation-grouping",
+        "assert-density",
+        "assert-implication",
+        "assert-parameters",
+        "assert-return-value",
+        "assert-side-effects",
+        "big-endian-names",
+        "bounded-loops",
+        "bounded-queues",
+        "callback-last",
+        "callback-name-prefix",
+        "check-return-value",
+        "comment-form",
+        "conditional-compilation",
+        "declaration-distance",
+        "division-intent",
+        "django-atomic-update",
+        "django-unordered-slice",
+        "else-if-chain",
+        "else-if-final-else",
+        "explicit-options",
+        "explicit-sized-types",
+        "four-space-indent",
+        "function-too-long",
+        "if-braces",
+        "large-value-parameter",
+        "line-too-long",
+        "main-first",
+        "member-order",
+        "nesting-depth",
+        "no-abbreviations",
+        "no-alias",
+        "no-bare-except",
+        "no-complex-macros",
+        "no-compound-condition",
+        "no-dynamic-alloc",
+        "no-dynamic-exec",
+        "no-global-statement",
+        "no-goto",
+        "no-lambda",
+        "no-mutable-globals",
+        "no-nested-functions",
+        "no-panic-recovery",
+        "no-pass-in-except",
+        "no-recursion",
+        "no-silent-error-swallow",
+        "no-star-import",
+        "no-warning-suppression",
+        "options-struct",
+        "pointer-depth",
+        "positional-null-argument",
+        "positive-invariants",
+        "restrict-pointers",
+        "run-to-completion",
+        "short-flag-argument",
+        "simple-return-type",
+        "snake-case-names",
+        "split-compound-assert",
+        "too-many-parameters",
+        "trailing-comma",
+        "trivial-assert",
+        "unused-suppression"
+      ]
+    },
+    "selectors": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/selector"
+      }
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "error",
+        "hint",
+        "info",
+        "information",
+        "warn",
+        "warning"
+      ]
+    },
+    "severity_map": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "TS001": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS002": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS003": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS004": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS005": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS006": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS007": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS008": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS009": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS010": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS011": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS012": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS013": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS014": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS015": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS016": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS017": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS018": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS019": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS020": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS021": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS022": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS023": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS024": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS025": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS026": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS027": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS028": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS029": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS030": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS031": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS032": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS033": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS034": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS035": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS036": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS037": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS038": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS039": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS040": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS041": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS042": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS043": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS044": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS045": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS046": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS047": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS048": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS049": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS050": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS051": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS052": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS053": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS054": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS055": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS056": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS057": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS058": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS059": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS060": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS061": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS062": {
+          "$ref": "#/$defs/severity"
+        },
+        "TS063": {
+          "$ref": "#/$defs/severity"
+        },
+        "acronym-case": {
+          "$ref": "#/$defs/severity"
+        },
+        "allocation-grouping": {
+          "$ref": "#/$defs/severity"
+        },
+        "assert-density": {
+          "$ref": "#/$defs/severity"
+        },
+        "assert-implication": {
+          "$ref": "#/$defs/severity"
+        },
+        "assert-parameters": {
+          "$ref": "#/$defs/severity"
+        },
+        "assert-return-value": {
+          "$ref": "#/$defs/severity"
+        },
+        "assert-side-effects": {
+          "$ref": "#/$defs/severity"
+        },
+        "big-endian-names": {
+          "$ref": "#/$defs/severity"
+        },
+        "bounded-loops": {
+          "$ref": "#/$defs/severity"
+        },
+        "bounded-queues": {
+          "$ref": "#/$defs/severity"
+        },
+        "callback-last": {
+          "$ref": "#/$defs/severity"
+        },
+        "callback-name-prefix": {
+          "$ref": "#/$defs/severity"
+        },
+        "check-return-value": {
+          "$ref": "#/$defs/severity"
+        },
+        "comment-form": {
+          "$ref": "#/$defs/severity"
+        },
+        "conditional-compilation": {
+          "$ref": "#/$defs/severity"
+        },
+        "declaration-distance": {
+          "$ref": "#/$defs/severity"
+        },
+        "division-intent": {
+          "$ref": "#/$defs/severity"
+        },
+        "django-atomic-update": {
+          "$ref": "#/$defs/severity"
+        },
+        "django-unordered-slice": {
+          "$ref": "#/$defs/severity"
+        },
+        "else-if-chain": {
+          "$ref": "#/$defs/severity"
+        },
+        "else-if-final-else": {
+          "$ref": "#/$defs/severity"
+        },
+        "explicit-options": {
+          "$ref": "#/$defs/severity"
+        },
+        "explicit-sized-types": {
+          "$ref": "#/$defs/severity"
+        },
+        "four-space-indent": {
+          "$ref": "#/$defs/severity"
+        },
+        "function-too-long": {
+          "$ref": "#/$defs/severity"
+        },
+        "if-braces": {
+          "$ref": "#/$defs/severity"
+        },
+        "large-value-parameter": {
+          "$ref": "#/$defs/severity"
+        },
+        "line-too-long": {
+          "$ref": "#/$defs/severity"
+        },
+        "main-first": {
+          "$ref": "#/$defs/severity"
+        },
+        "member-order": {
+          "$ref": "#/$defs/severity"
+        },
+        "nesting-depth": {
+          "$ref": "#/$defs/severity"
+        },
+        "no-abbreviations": {
+          "$ref": "#/$defs/severity"
+        },
+        "no-alias": {
+          "$ref": "#/$defs/severity"
+        },
+        "no-bare-except": {
+          "$ref": "#/$defs/severity"
+        },
+        "no-complex-macros": {
+          "$ref": "#/$defs/severity"
+        },
+        "no-compound-condition": {
+          "$ref": "#/$defs/severity"
+        },
+        "no-dynamic-alloc": {
+          "$ref": "#/$defs/severity"
+        },
+        "no-dynamic-exec": {
+          "$ref": "#/$defs/severity"
+        },
+        "no-global-statement": {
+          "$ref": "#/$defs/severity"
+        },
+        "no-goto": {
+          "$ref": "#/$defs/severity"
+        },
+        "no-lambda": {
+          "$ref": "#/$defs/severity"
+        },
+        "no-mutable-globals": {
+          "$ref": "#/$defs/severity"
+        },
+        "no-nested-functions": {
+          "$ref": "#/$defs/severity"
+        },
+        "no-panic-recovery": {
+          "$ref": "#/$defs/severity"
+        },
+        "no-pass-in-except": {
+          "$ref": "#/$defs/severity"
+        },
+        "no-recursion": {
+          "$ref": "#/$defs/severity"
+        },
+        "no-silent-error-swallow": {
+          "$ref": "#/$defs/severity"
+        },
+        "no-star-import": {
+          "$ref": "#/$defs/severity"
+        },
+        "no-warning-suppression": {
+          "$ref": "#/$defs/severity"
+        },
+        "options-struct": {
+          "$ref": "#/$defs/severity"
+        },
+        "pointer-depth": {
+          "$ref": "#/$defs/severity"
+        },
+        "positional-null-argument": {
+          "$ref": "#/$defs/severity"
+        },
+        "positive-invariants": {
+          "$ref": "#/$defs/severity"
+        },
+        "restrict-pointers": {
+          "$ref": "#/$defs/severity"
+        },
+        "run-to-completion": {
+          "$ref": "#/$defs/severity"
+        },
+        "short-flag-argument": {
+          "$ref": "#/$defs/severity"
+        },
+        "simple-return-type": {
+          "$ref": "#/$defs/severity"
+        },
+        "snake-case-names": {
+          "$ref": "#/$defs/severity"
+        },
+        "split-compound-assert": {
+          "$ref": "#/$defs/severity"
+        },
+        "too-many-parameters": {
+          "$ref": "#/$defs/severity"
+        },
+        "trailing-comma": {
+          "$ref": "#/$defs/severity"
+        },
+        "trivial-assert": {
+          "$ref": "#/$defs/severity"
+        },
+        "unused-suppression": {
+          "$ref": "#/$defs/severity"
+        }
+      }
+    },
+    "target_version_string": {
+      "type": "string",
+      "enum": [
+        "py38",
+        "3.8",
+        "py39",
+        "3.9",
+        "py310",
+        "3.10",
+        "py311",
+        "3.11",
+        "py312",
+        "3.12",
+        "py313",
+        "3.13",
+        "py314",
+        "3.14",
+        "py315",
+        "3.15"
+      ]
+    }
+  },
+  "properties": {
+    "assertions_per_function_min": {
+      "$ref": "#/$defs/limit",
+      "description": "The minimum average number of assertions per function in a file.",
+      "default": 2
+    },
+    "assertions-per-function-min": {
+      "$ref": "#/$defs/limit",
+      "description": "The minimum average number of assertions per function in a file.",
+      "default": 2
+    },
+    "cache_dir": {
+      "$ref": "#/$defs/non_empty_string",
+      "description": "The directory of the cache. The cache lists the files that have no findings.",
+      "default": ".tigerstyle_cache"
+    },
+    "cache-dir": {
+      "$ref": "#/$defs/non_empty_string",
+      "description": "The directory of the cache. The cache lists the files that have no findings.",
+      "default": ".tigerstyle_cache"
+    },
+    "declaration_distance_max": {
+      "$ref": "#/$defs/limit",
+      "description": "The maximum number of statements between a declaration and its first use.",
+      "default": 5
+    },
+    "declaration-distance-max": {
+      "$ref": "#/$defs/limit",
+      "description": "The maximum number of statements between a declaration and its first use.",
+      "default": 5
+    },
+    "else_if_chain_max": {
+      "$ref": "#/$defs/limit",
+      "description": "The maximum number of branches in an else-if chain.",
+      "default": 3
+    },
+    "else-if-chain-max": {
+      "$ref": "#/$defs/limit",
+      "description": "The maximum number of branches in an else-if chain.",
+      "default": 3
+    },
+    "exclude": {
+      "$ref": "#/$defs/non_empty_strings",
+      "description": "The glob patterns of the files to skip. They replace the default patterns."
+    },
+    "extend": {
+      "$ref": "#/$defs/non_empty_string",
+      "description": "The path of a configuration file to inherit from. The settings of that file are applied first. A relative pattern is resolved against the directory of the file that declares it."
+    },
+    "extend_exclude": {
+      "$ref": "#/$defs/non_empty_strings",
+      "description": "The glob patterns of additional files to skip."
+    },
+    "extend-exclude": {
+      "$ref": "#/$defs/non_empty_strings",
+      "description": "The glob patterns of additional files to skip."
+    },
+    "extend_fixable": {
+      "$ref": "#/$defs/selectors",
+      "description": "Additional rules whose fixes can be applied, besides the rules in fixable."
+    },
+    "extend-fixable": {
+      "$ref": "#/$defs/selectors",
+      "description": "Additional rules whose fixes can be applied, besides the rules in fixable."
+    },
+    "extend_include": {
+      "$ref": "#/$defs/non_empty_strings",
+      "description": "The glob patterns of additional files to lint, besides the files in include. Only files with the extension of a supported language are read."
+    },
+    "extend-include": {
+      "$ref": "#/$defs/non_empty_strings",
+      "description": "The glob patterns of additional files to lint, besides the files in include. Only files with the extension of a supported language are read."
+    },
+    "extend_per_file_ignores": {
+      "$ref": "#/$defs/per_file_ignores_map",
+      "description": "Additional rules to ignore in specific files, besides the rules in per_file_ignores."
+    },
+    "extend-per-file-ignores": {
+      "$ref": "#/$defs/per_file_ignores_map",
+      "description": "Additional rules to ignore in specific files, besides the rules in per_file_ignores."
+    },
+    "extend_safe_fixes": {
+      "$ref": "#/$defs/selectors",
+      "description": "Additional rules whose fixes are treated as safe. If a rule matches both extend_safe_fixes and extend_unsafe_fixes, the more specific selector is used. If both are equally specific, extend_unsafe_fixes is used."
+    },
+    "extend-safe-fixes": {
+      "$ref": "#/$defs/selectors",
+      "description": "Additional rules whose fixes are treated as safe. If a rule matches both extend_safe_fixes and extend_unsafe_fixes, the more specific selector is used. If both are equally specific, extend_unsafe_fixes is used."
+    },
+    "extend_select": {
+      "$ref": "#/$defs/selectors",
+      "description": "Additional rules to enable, besides the default set."
+    },
+    "extend-select": {
+      "$ref": "#/$defs/selectors",
+      "description": "Additional rules to enable, besides the default set."
+    },
+    "extend_unsafe_fixes": {
+      "$ref": "#/$defs/selectors",
+      "description": "Additional rules whose fixes are treated as unsafe. If a rule matches both extend_safe_fixes and extend_unsafe_fixes, the more specific selector is used. If both are equally specific, extend_unsafe_fixes is used."
+    },
+    "extend-unsafe-fixes": {
+      "$ref": "#/$defs/selectors",
+      "description": "Additional rules whose fixes are treated as unsafe. If a rule matches both extend_safe_fixes and extend_unsafe_fixes, the more specific selector is used. If both are equally specific, extend_unsafe_fixes is used."
+    },
+    "fixable": {
+      "$ref": "#/$defs/selectors",
+      "description": "The rules whose fixes can be applied. They replace the default set."
+    },
+    "force_exclude": {
+      "type": "boolean",
+      "description": "Apply the exclude patterns to paths that are passed on the command line. The language server always applies them to the documents of the project.",
+      "default": false
+    },
+    "force-exclude": {
+      "type": "boolean",
+      "description": "Apply the exclude patterns to paths that are passed on the command line. The language server always applies them to the documents of the project.",
+      "default": false
+    },
+    "function_lines_max": {
+      "$ref": "#/$defs/limit",
+      "description": "The maximum number of lines in a function.",
+      "default": 70
+    },
+    "function-lines-max": {
+      "$ref": "#/$defs/limit",
+      "description": "The maximum number of lines in a function.",
+      "default": 70
+    },
+    "ignore": {
+      "$ref": "#/$defs/selectors",
+      "description": "The rules to disable. If a rule also matches select or extend_select, the more specific selector is used. If both are equally specific, the rule is disabled. A select in a child configuration, in a language block or on the command line clears the inherited ignore entries."
+    },
+    "include": {
+      "$ref": "#/$defs/non_empty_strings",
+      "description": "The glob patterns of the files to lint. They replace the default patterns. Only files with the extension of a supported language are read: cjs, cts, go, js, jsx, mjs, mts, odin, py, pyi, pyw, rs, ts, tsx and zig."
+    },
+    "language": {
+      "type": "object",
+      "description": "The settings for one language. You can override the limits, the severities, select, extend_select and ignore. A limit on the command line overrides both the top-level value and the value for the language.",
+      "additionalProperties": false,
+      "properties": {
+        "go": {
+          "$ref": "#/$defs/language_override"
+        },
+        "javascript": {
+          "$ref": "#/$defs/language_override"
+        },
+        "odin": {
+          "$ref": "#/$defs/language_override"
+        },
+        "python": {
+          "$ref": "#/$defs/language_override"
+        },
+        "rust": {
+          "$ref": "#/$defs/language_override"
+        },
+        "typescript": {
+          "$ref": "#/$defs/language_override"
+        },
+        "zig": {
+          "$ref": "#/$defs/language_override"
+        }
+      }
+    },
+    "line_length_max": {
+      "$ref": "#/$defs/limit",
+      "description": "The maximum number of columns in a line.",
+      "default": 100
+    },
+    "line-length-max": {
+      "$ref": "#/$defs/limit",
+      "description": "The maximum number of columns in a line.",
+      "default": 100
+    },
+    "lint_generated": {
+      "type": "boolean",
+      "description": "Lint generated files and minified JavaScript files.",
+      "default": false
+    },
+    "lint-generated": {
+      "type": "boolean",
+      "description": "Lint generated files and minified JavaScript files.",
+      "default": false
+    },
+    "nesting_depth_max": {
+      "$ref": "#/$defs/limit",
+      "description": "The maximum nesting depth of a block in a function.",
+      "default": 4
+    },
+    "nesting-depth-max": {
+      "$ref": "#/$defs/limit",
+      "description": "The maximum nesting depth of a block in a function.",
+      "default": 4
+    },
+    "parameter_exempt_types": {
+      "$ref": "#/$defs/non_empty_strings",
+      "description": "The parameter types that TS022 does not report. Use it for types that are validated by the code that creates them."
+    },
+    "parameter-exempt-types": {
+      "$ref": "#/$defs/non_empty_strings",
+      "description": "The parameter types that TS022 does not report. Use it for types that are validated by the code that creates them."
+    },
+    "parameters_max": {
+      "$ref": "#/$defs/limit",
+      "description": "The maximum number of parameters of a function.",
+      "default": 7
+    },
+    "parameters-max": {
+      "$ref": "#/$defs/limit",
+      "description": "The maximum number of parameters of a function.",
+      "default": 7
+    },
+    "per_file_ignores": {
+      "$ref": "#/$defs/per_file_ignores_map",
+      "description": "The rules to ignore in specific files. The entries replace the per_file_ignores entries of an extended configuration. Its extend_per_file_ignores entries remain in effect."
+    },
+    "per-file-ignores": {
+      "$ref": "#/$defs/per_file_ignores_map",
+      "description": "The rules to ignore in specific files. The entries replace the per_file_ignores entries of an extended configuration. Its extend_per_file_ignores entries remain in effect."
+    },
+    "preview": {
+      "type": "boolean",
+      "description": "Enable the rules that are in preview.",
+      "default": false
+    },
+    "required_version": {
+      "$ref": "#/$defs/required_version_string",
+      "description": "The versions of tigerstyle-lsp that this configuration supports. The value contains up to 16 clauses, separated by commas, and the version must satisfy all of them. A clause is a version with an optional operator: ==, !=, <, <=, >, >=, ~=, ^ or =. An equality check compares only the parts that you write. For example, ==1.2 matches 1.2.3. The operators == and != also accept a wildcard at the end, such as ==0.1.*. An invalid clause is rejected."
+    },
+    "required-version": {
+      "$ref": "#/$defs/required_version_string",
+      "description": "The versions of tigerstyle-lsp that this configuration supports. The value contains up to 16 clauses, separated by commas, and the version must satisfy all of them. A clause is a version with an optional operator: ==, !=, <, <=, >, >=, ~=, ^ or =. An equality check compares only the parts that you write. For example, ==1.2 matches 1.2.3. The operators == and != also accept a wildcard at the end, such as ==0.1.*. An invalid clause is rejected."
+    },
+    "respect_gitignore": {
+      "type": "boolean",
+      "description": "Skip the files that are ignored by the nearest .gitignore file.",
+      "default": true
+    },
+    "respect-gitignore": {
+      "type": "boolean",
+      "description": "Skip the files that are ignored by the nearest .gitignore file.",
+      "default": true
+    },
+    "select": {
+      "$ref": "#/$defs/selectors",
+      "description": "The rules to enable. They replace the default set."
+    },
+    "severity": {
+      "$ref": "#/$defs/severity_map",
+      "description": "The severity of individual rules."
+    },
+    "target_version": {
+      "$ref": "#/$defs/target_version_string",
+      "description": "The Python version that is used to parse and format Python files, from py38 to py315. The forms 3.8 to 3.15 are also accepted. If it is not set, the version is read from project.requires-python in the nearest pyproject.toml file. If that is not set either, files are parsed as py315 and formatted for py310.",
+      "default": "py315"
+    },
+    "target-version": {
+      "$ref": "#/$defs/target_version_string",
+      "description": "The Python version that is used to parse and format Python files, from py38 to py315. The forms 3.8 to 3.15 are also accepted. If it is not set, the version is read from project.requires-python in the nearest pyproject.toml file. If that is not set either, files are parsed as py315 and formatted for py310.",
+      "default": "py315"
+    },
+    "unfixable": {
+      "$ref": "#/$defs/selectors",
+      "description": "The rules whose fixes are not applied. If a rule also matches fixable or extend_fixable, the more specific selector is used. If both are equally specific, the fix is not applied. A fixable in a child configuration or on the command line clears the inherited unfixable entries."
+    }
+  }
+}

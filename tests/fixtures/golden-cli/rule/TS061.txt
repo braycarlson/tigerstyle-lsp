@@ -1,0 +1,14 @@
+TS061 django-atomic-update
+
+Updating a Django model counter in Python and calling save() loses concurrent updates; use F() or select_for_update().
+
+languages: python
+severity: warning
+default: on
+group: stable
+go: Django is a Python framework.
+javascript: Django is a Python framework.
+odin: Django is a Python framework.
+rust: Django is a Python framework.
+typescript: Django is a Python framework.
+zig: Django is a Python framework.

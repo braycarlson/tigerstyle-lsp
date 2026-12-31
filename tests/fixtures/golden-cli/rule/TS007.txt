@@ -1,0 +1,14 @@
+TS007 no-dynamic-exec
+
+Code is not built and run at runtime, because nothing can be checked before it executes.
+
+languages: javascript python typescript
+severity: error
+default: on
+group: stable
+go: Go cannot evaluate source text at runtime. plugin.Open loads a compiled shared object.
+odin: Odin cannot evaluate source text at runtime. core:dynlib loads a compiled shared library.
+rust: Rust cannot evaluate source text at runtime. Crates such as libloading load a compiled shared library.
+zig: Zig cannot evaluate source text at runtime. std.DynLib.open loads a compiled shared library.
+
+NASA P10 Rule 10: "All code must be checked daily with at least one, but preferably more than one, state-of-the-art static source code analyzer and should pass the analyses with zero warnings."

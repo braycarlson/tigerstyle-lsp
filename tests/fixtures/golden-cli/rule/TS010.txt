@@ -1,0 +1,14 @@
+TS010 no-pass-in-except
+
+A handler that does nothing hides the failure it caught.
+
+languages: javascript python typescript
+severity: error
+default: on
+group: stable
+go: Go does not have exception handlers.
+odin: Odin does not have exception handlers.
+rust: Rust does not have exception handlers.
+zig: Zig does not have exception handlers.
+
+TigerStyle: "All errors must be handled. [...] Specifically, we found that almost all (92%) of the catastrophic system failures are the result of incorrect handling of non-fatal errors explicitly signaled in software."

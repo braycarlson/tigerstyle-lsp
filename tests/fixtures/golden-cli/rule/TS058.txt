@@ -1,0 +1,10 @@
+TS058 else-if-final-else
+
+An else-if chain ends with a final else so the remaining case is handled or rejected explicitly.
+
+languages: go javascript odin python rust typescript zig
+severity: warning
+default: opt-in
+group: stable
+
+TigerStyle: "Again, consider whether a single `if` does not also need a matching `else` branch, to ensure that the positive and negative spaces are handled or asserted."

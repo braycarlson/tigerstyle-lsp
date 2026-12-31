@@ -1,0 +1,10 @@
+TS063 positional-null-argument
+
+A null literal passed by position hides what parameter is omitted; name the argument at the call site.
+
+languages: go javascript odin python rust typescript zig
+severity: info
+default: opt-in
+group: stable
+
+TigerStyle: "If an argument can be `null`, it should be named so that the meaning of `null` literal at the call site is clear."

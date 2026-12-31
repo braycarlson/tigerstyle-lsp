@@ -1,0 +1,3622 @@
+{
+ "sample": [
+  {
+   "column": 4,
+   "corpus": "tigerbeetle",
+   "path": "src/scripts/cfo.zig",
+   "row": 1250,
+   "rule": "TS002",
+   "text": "fn merge(",
+   "verdict": "true"
+  },
+  {
+   "column": 0,
+   "corpus": "tigerbeetle",
+   "path": "src/docs_website/src/file_checker.zig",
+   "row": 14,
+   "rule": "TS005",
+   "text": "var file_cache: std.StringHashMap([]const u8) = undefined;",
+   "verdict": "true"
+  },
+  {
+   "column": 0,
+   "corpus": "tigerbeetle",
+   "path": "src/vsr/checksum.zig",
+   "row": 44,
+   "rule": "TS005",
+   "text": "var seed_state: Aegis128LMac_128 = undefined;",
+   "verdict": "true"
+  },
+  {
+   "column": 8,
+   "corpus": "tigerbeetle",
+   "path": "src/io/linux.zig",
+   "row": 173,
+   "rule": "TS006",
+   "text": "while (true) {",
+   "verdict": "true"
+  },
+  {
+   "column": 4,
+   "corpus": "tigerbeetle",
+   "path": "src/io/windows.zig",
+   "row": 1590,
+   "rule": "TS006",
+   "text": "while (true) {",
+   "verdict": "true"
+  },
+  {
+   "column": 20,
+   "corpus": "tigerbeetle",
+   "path": "src/scripts/cfo.zig",
+   "row": 814,
+   "rule": "TS008",
+   "text": "if (stdx.cut_prefix(label.name, \"fuzz \")) |suffix| {",
+   "verdict": "true"
+  },
+  {
+   "column": 2,
+   "corpus": "ols",
+   "path": "tools/odinfmt/tests/random/demo.odin",
+   "row": 1462,
+   "rule": "TS024",
+   "text": "assert(len(names) == len(types) && len(names) == len(tags))",
+   "verdict": "true"
+  },
+  {
+   "column": 16,
+   "corpus": "tigerbeetle",
+   "path": "src/stdx/shell.zig",
+   "row": 793,
+   "rule": "TS024",
+   "text": "assert(pos_start > 0 and cmd[pos_start - 1] == '}');",
+   "verdict": "true"
+  },
+  {
+   "column": 4,
+   "corpus": "tigerbeetle",
+   "path": "src/stdx/shell.zig",
+   "row": 1101,
+   "rule": "TS024",
+   "text": "assert(date_time.year >= 1980 and date_time.year <= 2107);",
+   "verdict": "true"
+  },
+  {
+   "column": 12,
+   "corpus": "tigerbeetle",
+   "path": "src/io/windows.zig",
+   "row": 177,
+   "rule": "TS025",
+   "text": "var min_expires: ?u64 = null;",
+   "verdict": "true"
+  },
+  {
+   "column": 0,
+   "corpus": "tigerbeetle",
+   "path": "src/vsr.zig",
+   "row": 1646,
+   "rule": "TS026",
+   "text": "            return checkpoint + constants.lsm_compaction_ops;",
+   "verdict": "true"
+  },
+  {
+   "column": 20,
+   "corpus": "tigerbeetle",
+   "path": "src/io/windows.zig",
+   "row": 709,
+   "rule": "TS030",
+   "text": "if (rc != os.windows.FALSE)",
+   "verdict": "true"
+  },
+  {
+   "column": 8,
+   "corpus": "ols",
+   "path": "tools/odinfmt/tests/random/demo.odin",
+   "row": 377,
+   "rule": "TS035",
+   "text": "when ODIN_ARCH == .i386 {",
+   "verdict": "false"
+  },
+  {
+   "column": 11,
+   "corpus": "tigerbeetle",
+   "path": "src/clients/go/go_bindings.zig",
+   "row": 361,
+   "rule": "TS036",
+   "text": "assert(buffer.pop() == '\\n');",
+   "verdict": "true"
+  },
+  {
+   "column": 15,
+   "corpus": "tigerbeetle",
+   "path": "src/scripts/client_readmes.zig",
+   "row": 624,
+   "rule": "TS036",
+   "text": "assert(section_content.pop() == '\\n');",
+   "verdict": "true"
+  },
+  {
+   "column": 15,
+   "corpus": "tigerbeetle",
+   "path": "src/scripts/client_readmes.zig",
+   "row": 661,
+   "rule": "TS036",
+   "text": "assert(ctx.buffer.pop() == '\\n');",
+   "verdict": "true"
+  },
+  {
+   "column": 12,
+   "corpus": "tigerbeetle",
+   "path": "src/tidy.zig",
+   "row": 642,
+   "rule": "TS038",
+   "text": "if (!declaration_keyword) {",
+   "verdict": "true"
+  },
+  {
+   "column": 11,
+   "corpus": "tigerbeetle",
+   "path": "src/stdx/shell.zig",
+   "row": 953,
+   "rule": "TS042",
+   "text": "pub const HttpOptions = struct {",
+   "verdict": "true"
+  },
+  {
+   "column": 15,
+   "corpus": "ols",
+   "path": "tools/odinfmt/tests/random/demo.odin",
+   "row": 379,
+   "rule": "TS035",
+   "text": "} else when ODIN_ARCH == .amd64 {",
+   "verdict": "false"
+  },
+  {
+   "column": 1,
+   "corpus": "ols",
+   "path": "tools/odinfmt/tests/random/demo.odin",
+   "row": 2455,
+   "rule": "TS048",
+   "text": "main :: proc() {",
+   "verdict": "false"
+  },
+  {
+   "column": 8,
+   "corpus": "tigerbeetle",
+   "path": "src/clients/node/node_bindings.zig",
+   "row": 265,
+   "rule": "TS048",
+   "text": "pub fn main() !void {",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "tigerbeetle",
+   "path": "src/vsr.zig",
+   "row": 204,
+   "rule": "TS047",
+   "text": "if (zone.size()) |zone_size| {",
+   "verdict": "true"
+  },
+  {
+   "column": 59,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/cli/args.zig",
+   "row": 1348,
+   "rule": "TS001",
+   "text": "if (value.len > 0 and value[0] == '+') return self.next();",
+   "verdict": "true"
+  },
+  {
+   "column": 33,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/input/Binding.zig",
+   "row": 1574,
+   "rule": "TS001",
+   "text": "try formatValue(writer, @field(value, field.name));",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/inspector/widgets/pagelist.zig",
+   "row": 177,
+   "rule": "TS002",
+   "text": "fn compressionTable(pages: *const PageList) void {",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/simd/vt.zig",
+   "row": 40,
+   "rule": "TS002",
+   "text": "fn utf8DecodeUntilControlSeqScalar(",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 18696,
+   "rule": "TS002",
+   "text": "test \"PageList resize reflow less cols wide char bulk run odd cols spacer head\" {",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/terminal.zig",
+   "row": 5623,
+   "rule": "TS002",
+   "text": "test \"kitty clipboard write via C effects\" {",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/snapshot/screen.zig",
+   "row": 322,
+   "rule": "TS002",
+   "text": "pub fn decode(",
+   "verdict": "true"
+  },
+  {
+   "column": 19,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/kitty/graphics_pixel.zig",
+   "row": 64,
+   "rule": "TS003",
+   "text": "pub fn composeRect(",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/inspector/widgets/pagelist.zig",
+   "row": 1,
+   "rule": "TS004",
+   "text": "const std = @import(\"std\");",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/stream_terminal.zig",
+   "row": 4432,
+   "rule": "TS005",
+   "text": "var last_mimes: [8][64]u8 = undefined;",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/stream_terminal.zig",
+   "row": 4444,
+   "rule": "TS005",
+   "text": "var read_reply_twice: bool = false;",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/stream_terminal.zig",
+   "row": 6911,
+   "rule": "TS005",
+   "text": "var written: std.ArrayList(u8) = .empty;",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 6143,
+   "rule": "TS006",
+   "text": "while (it.next()) |p| {",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/Screen.zig",
+   "row": 11773,
+   "rule": "TS006",
+   "text": "while (new_page.styles.add(",
+   "verdict": "true"
+  },
+  {
+   "column": 25,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/input/Binding.zig",
+   "row": 1758,
+   "rule": "TS008",
+   "text": "if (@field(result.mods, field.name)) return Error.InvalidFormat;",
+   "verdict": "true"
+  },
+  {
+   "column": 29,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 3450,
+   "rule": "TS008",
+   "text": "if (self.pinIsActive(new_pin)) {",
+   "verdict": "true"
+  },
+  {
+   "column": 33,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/stream.zig",
+   "row": 808,
+   "rule": "TS008",
+   "text": "if (@reduce(.Or, stop)) {",
+   "verdict": "true"
+  },
+  {
+   "column": 39,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/stream.zig",
+   "row": 2447,
+   "rule": "TS008",
+   "text": "16 => if (input.params.len == 1) {",
+   "verdict": "true"
+  },
+  {
+   "column": 101,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/inspector/widgets/pagelist.zig",
+   "row": 922,
+   "rule": "TS012",
+   "text": "widgets.helpMarker(\"Extra codepoints that combine with the primary codepoint to form the grapheme cluster.\");",
+   "verdict": "true"
+  },
+  {
+   "column": 101,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/kitty_graphics.zig",
+   "row": 1699,
+   "rule": "TS012",
+   "text": "try testing.expectEqual(Result.success, terminal_c.get(t, .kitty_graphics, @ptrCast(&graphics)));",
+   "verdict": "true"
+  },
+  {
+   "column": 101,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/terminal.zig",
+   "row": 6052,
+   "rule": "TS012",
+   "text": "fn sizeCb(_: Terminal, _: ?*anyopaque, out_size: *size_report.Size) callconv(lib.calling_conv) bool {",
+   "verdict": "true"
+  },
+  {
+   "column": 17,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/kitty_graphics.zig",
+   "row": 285,
+   "rule": "TS016",
+   "text": "const ptr = alloc.create(PlacementIteratorWrapper) catch {",
+   "verdict": "true"
+  },
+  {
+   "column": 22,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/simd/base64_scalar.zig",
+   "row": 11,
+   "rule": "TS022",
+   "text": "pub fn isAlphabetChar(c: u8) bool {",
+   "verdict": "true"
+  },
+  {
+   "column": 31,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/terminal.zig",
+   "row": 701,
+   "rule": "TS022",
+   "text": "fn programStatusTrampoline(",
+   "verdict": "true"
+  },
+  {
+   "column": 18,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/kitty/dnd_response.zig",
+   "row": 45,
+   "rule": "TS022",
+   "text": "pub fn format(self: RequestKeys, writer: *std.Io.Writer) !void {",
+   "verdict": "true"
+  },
+  {
+   "column": 21,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 5352,
+   "rule": "TS023",
+   "text": "if (p.node != node or",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/kitty/graphics_storage.zig",
+   "row": 1477,
+   "rule": "TS023",
+   "text": "if (delete_unused and matched) self.deleteIfUnused(alloc, image_id);",
+   "verdict": "true"
+  },
+  {
+   "column": 16,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/snapshot/fixture.zig",
+   "row": 286,
+   "rule": "TS023",
+   "text": "while (index.* < source.len and source[index.*] != '\\n') {",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/kitty_graphics.zig",
+   "row": 923,
+   "rule": "TS024",
+   "text": "try testing.expect(z >= std.math.minInt(i32) / 2 and z < 0);",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/kitty/graphics_storage.zig",
+   "row": 2046,
+   "rule": "TS024",
+   "text": "assert(count > 0 and count < span);",
+   "verdict": "true"
+  },
+  {
+   "column": 31,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 6592,
+   "rule": "TS025",
+   "text": "const next_page = row.node.next orelse break :next null;",
+   "verdict": "true"
+  },
+  {
+   "column": 11,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 19604,
+   "rule": "TS025",
+   "text": "const first_page_cap = first_page_node.capacity().rows;",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/sys.zig",
+   "row": 386,
+   "rule": "TS025",
+   "text": "var total_len: usize = 0;",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/terminal.zig",
+   "row": 5760,
+   "rule": "TS025",
+   "text": "var last_mimes_len: usize = 0;",
+   "verdict": "true"
+  },
+  {
+   "column": 11,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/kitty/clipboard_command.zig",
+   "row": 29,
+   "rule": "TS025",
+   "text": "pub const max_mime_len = 256;",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/stream_terminal.zig",
+   "row": 3845,
+   "rule": "TS025",
+   "text": "var last_progress: ?u8 = null;",
+   "verdict": "true"
+  },
+  {
+   "column": 27,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 3412,
+   "rule": "TS027",
+   "text": "const amount: usize = @abs(n);",
+   "verdict": "true"
+  },
+  {
+   "column": 18,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/kitty/graphics_storage.zig",
+   "row": 133,
+   "rule": "TS027",
+   "text": "total_bytes: usize = 0,",
+   "verdict": "true"
+  },
+  {
+   "column": 21,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/cli/args.zig",
+   "row": 1462,
+   "rule": "TS028",
+   "text": "self.r.fillMore() catch {};",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/cli/ssh-cache/DiskCache.zig",
+   "row": 764,
+   "rule": "TS028",
+   "text": "std.Io.Dir.cwd().deleteFile(testing.io, path) catch {};",
+   "verdict": "true"
+  },
+  {
+   "column": 17,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/Screen.zig",
+   "row": 3595,
+   "rule": "TS030",
+   "text": "if (row_pin.node == click_pin.node and",
+   "verdict": "true"
+  },
+  {
+   "column": 8,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/input/Binding.zig",
+   "row": 3459,
+   "rule": "TS031",
+   "text": "// too many",
+   "verdict": "true"
+  },
+  {
+   "column": 26,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 14616,
+   "rule": "TS031",
+   "text": "// In page is shifted",
+   "verdict": "true"
+  },
+  {
+   "column": 42,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/Screen.zig",
+   "row": 11898,
+   "rule": "TS031",
+   "text": "// which accounts for the load factor",
+   "verdict": "true"
+  },
+  {
+   "column": 8,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/Screen.zig",
+   "row": 793,
+   "rule": "TS032",
+   "text": "pub fn cursorCellEndOfPrev(self: *Screen) *pagepkg.Cell {",
+   "verdict": "true"
+  },
+  {
+   "column": 12,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/terminal.zig",
+   "row": 6361,
+   "rule": "TS032",
+   "text": "fn writePty(_: Terminal, _: ?*anyopaque, ptr: [*]const u8, len: usize) callconv(lib.calling_conv) void {",
+   "verdict": "true"
+  },
+  {
+   "column": 22,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/stream.zig",
+   "row": 4718,
+   "rule": "TS033",
+   "text": "comptime action: anytype,",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/Screen.zig",
+   "row": 362,
+   "rule": "TS035",
+   "text": "if (build_options.slow_runtime_safety) {",
+   "verdict": "true"
+  },
+  {
+   "column": 19,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/kitty_graphics.zig",
+   "row": 516,
+   "rule": "TS035",
+   "text": "if (comptime !build_options.kitty_graphics) return .no_value;",
+   "verdict": "true"
+  },
+  {
+   "column": 27,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/terminal.zig",
+   "row": 1951,
+   "rule": "TS035",
+   "text": "if (comptime !build_options.kitty_graphics) return .no_value;",
+   "verdict": "true"
+  },
+  {
+   "column": 57,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/cli/args.zig",
+   "row": 1654,
+   "rule": "TS036",
+   "text": "try testing.expectEqual(@as(?[]const u8, null), iter.next());",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 12663,
+   "rule": "TS036",
+   "text": "try testing.expect(it.next() == null);",
+   "verdict": "true"
+  },
+  {
+   "column": 45,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/terminal.zig",
+   "row": 2998,
+   "rule": "TS036",
+   "text": "try testing.expectEqual(Result.success, set(t, .mode, @ptrCast(&config)));",
+   "verdict": "true"
+  },
+  {
+   "column": 45,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/terminal.zig",
+   "row": 4972,
+   "rule": "TS036",
+   "text": "try testing.expectEqual(Result.success, set(t, .progress_report, null));",
+   "verdict": "true"
+  },
+  {
+   "column": 51,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/terminal.zig",
+   "row": 6672,
+   "rule": "TS036",
+   "text": "try testing.expectEqual(Result.invalid_value, set(t, .xt_checksum_extension, &invalid));",
+   "verdict": "true"
+  },
+  {
+   "column": 54,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/kitty/dnd_test.zig",
+   "row": 487,
+   "rule": "TS036",
+   "text": "try testing.expectEqualStrings(\"text/plain\", it.next().?);",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 15857,
+   "rule": "TS037",
+   "text": "var s = try init(alloc, .{ .cols = 10, .rows = 10, .max_size = 0 });",
+   "verdict": "true"
+  },
+  {
+   "column": 20,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/kitty/graphics_storage.zig",
+   "row": 1338,
+   "rule": "TS037",
+   "text": ".z => |v| {",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/stream_terminal.zig",
+   "row": 7302,
+   "rule": "TS037",
+   "text": "var read_buf: [256]u8 = undefined;",
+   "verdict": "true"
+  },
+  {
+   "column": 23,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/io.zig",
+   "row": 353,
+   "rule": "TS038",
+   "text": "if (slice.len <= buffer.len) {",
+   "verdict": "false"
+  },
+  {
+   "column": 13,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/input/Binding.zig",
+   "row": 159,
+   "rule": "TS039",
+   "text": "if (std.mem.eql(u8, prefix, \"all\")) {",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/inspector/widgets/pagelist.zig",
+   "row": 489,
+   "rule": "TS039",
+   "text": "if (pin.eql(active_pin)) {",
+   "verdict": "true"
+  },
+  {
+   "column": 17,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/kitty/clipboard_command.zig",
+   "row": 156,
+   "rule": "TS039",
+   "text": "if (std.mem.eql(u8, key, \"type\")) {",
+   "verdict": "true"
+  },
+  {
+   "column": 7,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/lib/tinyio/windows.zig",
+   "row": 12,
+   "rule": "TS042",
+   "text": "const Io = std.Io;",
+   "verdict": "true"
+  },
+  {
+   "column": 8,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/terminal.zig",
+   "row": 1074,
+   "rule": "TS042",
+   "text": "pub fn continuationAllocIo(",
+   "verdict": "true"
+  },
+  {
+   "column": 12,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/kitty/graphics_storage.zig",
+   "row": 942,
+   "rule": "TS042",
+   "text": "pub fn imagePtrByIdOrNumber(",
+   "verdict": "true"
+  },
+  {
+   "column": 11,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/input/Binding.zig",
+   "row": 4613,
+   "rule": "TS043",
+   "text": "const alloc = testing.allocator;",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 16202,
+   "rule": "TS043",
+   "text": "var it = s.rowIterator(.right_down, .{ .screen = .{} }, null);",
+   "verdict": "true"
+  },
+  {
+   "column": 11,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/kitty_graphics.zig",
+   "row": 1045,
+   "rule": "TS043",
+   "text": "const pending = try graphics.addPendingImage(testing.io, alloc, terminal_c.zigTerminal(t).?.screens.active, .{",
+   "verdict": "true"
+  },
+  {
+   "column": 11,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/kitty/graphics_storage.zig",
+   "row": 2720,
+   "rule": "TS043",
+   "text": "const tracked = t.screens.active.pages.countTrackedPins();",
+   "verdict": "true"
+  },
+  {
+   "column": 15,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/snapshot/screen.zig",
+   "row": 944,
+   "rule": "TS043",
+   "text": "const charset = try encodeCharsetState(self.charset);",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/terminal.zig",
+   "row": 4540,
+   "rule": "TS044",
+   "text": "const response = \"OK\";",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/Screen.zig",
+   "row": 6860,
+   "rule": "TS046",
+   "text": "defer s.deinit();",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/render.zig",
+   "row": 2694,
+   "rule": "TS046",
+   "text": "defer terminal_c.free(terminal);",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/kitty/graphics_storage.zig",
+   "row": 2634,
+   "rule": "TS046",
+   "text": "defer s.deinit(alloc, t.screens.active);",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/stream_terminal.zig",
+   "row": 6972,
+   "rule": "TS046",
+   "text": "defer S.deinit();",
+   "verdict": "true"
+  },
+  {
+   "column": 17,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 2306,
+   "rule": "TS047",
+   "text": "if (comptime std.debug.runtime_safety) {",
+   "verdict": "true"
+  },
+  {
+   "column": 21,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 2385,
+   "rule": "TS047",
+   "text": "if (comptime std.debug.runtime_safety) {",
+   "verdict": "true"
+  },
+  {
+   "column": 21,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 2411,
+   "rule": "TS047",
+   "text": "if (comptime std.debug.runtime_safety) {",
+   "verdict": "true"
+  },
+  {
+   "column": 21,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 2496,
+   "rule": "TS047",
+   "text": "if (comptime std.debug.runtime_safety) {",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 2955,
+   "rule": "TS047",
+   "text": "if (build_options.slow_runtime_safety) {",
+   "verdict": "true"
+  },
+  {
+   "column": 17,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 7340,
+   "rule": "TS047",
+   "text": "if (top.y == bottom.y) {",
+   "verdict": "true"
+  },
+  {
+   "column": 31,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 7348,
+   "rule": "TS049",
+   "text": "} else assert(false);",
+   "verdict": "true"
+  },
+  {
+   "column": 12,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 9926,
+   "rule": "TS055",
+   "text": "}).?);",
+   "verdict": "true"
+  },
+  {
+   "column": 42,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 13447,
+   "rule": "TS055",
+   "text": "} }, s.pointFromPin(.screen, hl.end).?);",
+   "verdict": "true"
+  },
+  {
+   "column": 17,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/Screen.zig",
+   "row": 10192,
+   "rule": "TS055",
+   "text": "} }).?, boundary_codepoints).?;",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/kitty_graphics.zig",
+   "row": 1566,
+   "rule": "TS055",
+   "text": "));",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/render.zig",
+   "row": 2742,
+   "rule": "TS055",
+   "text": "));",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/terminal.zig",
+   "row": 3114,
+   "rule": "TS055",
+   "text": "));",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/terminal.zig",
+   "row": 6504,
+   "rule": "TS055",
+   "text": "));",
+   "verdict": "true"
+  },
+  {
+   "column": 16,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/lib/tinyio/windows.zig",
+   "row": 146,
+   "rule": "TS040",
+   "text": "out.setLen(byte_len / 2);",
+   "verdict": "true"
+  },
+  {
+   "column": 33,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 9399,
+   "rule": "TS040",
+   "text": "const overlap_rows: usize = full.rows / 2;",
+   "verdict": "true"
+  },
+  {
+   "column": 33,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/c/kitty_graphics.zig",
+   "row": 923,
+   "rule": "TS040",
+   "text": "try testing.expect(z >= std.math.minInt(i32) / 2 and z < 0);",
+   "verdict": "true"
+  },
+  {
+   "column": 17,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/kitty/graphics_storage.zig",
+   "row": 1834,
+   "rule": "TS040",
+   "text": "@as(u64, denominator) / 2) / @as(u64, denominator);",
+   "verdict": "true"
+  },
+  {
+   "column": 16,
+   "corpus": "ghostty",
+   "labelled": "session",
+   "path": "src/terminal/PageList.zig",
+   "row": 8647,
+   "rule": "TS045",
+   "text": "const tw = compressPage_tw;",
+   "verdict": "false"
+  },
+  {
+   "column": 8,
+   "corpus": "ols",
+   "labelled": "session",
+   "path": "tools/odinfmt/tests/random/demo.odin",
+   "row": 826,
+   "rule": "TS045",
+   "text": "c := context // this `context` is the same as the parent procedure that it was called from",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "ols",
+   "labelled": "session",
+   "path": "tools/odinfmt/tests/random/demo.odin",
+   "row": 923,
+   "rule": "TS045",
+   "text": "c := context",
+   "verdict": "true"
+  },
+  {
+   "column": 51,
+   "corpus": "tigerbeetle",
+   "labelled": "session",
+   "path": "src/stdx/shell.zig",
+   "row": 1220,
+   "rule": "TS053",
+   "text": "var hasher = std.crypto.hash.sha2.Sha256.init(.{});",
+   "verdict": "false"
+  },
+  {
+   "column": 5,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 231,
+   "rule": "TS001",
+   "text": "pub fn submit(self: *Loop) SubmitError!void {",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 362,
+   "rule": "TS001",
+   "text": "inline fn add_(",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 362,
+   "rule": "TS002",
+   "text": "inline fn add_(",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/watcher/tcp.zig",
+   "row": 711,
+   "rule": "TS002",
+   "text": "test \"TCP: Queued writes\" {",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 158,
+   "rule": "TS006",
+   "text": "while (true) {",
+   "verdict": "true"
+  },
+  {
+   "column": 44,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 381,
+   "rule": "TS008",
+   "text": "} else |retry_err| switch (retry_err) {",
+   "verdict": "true"
+  },
+  {
+   "column": 101,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 194,
+   "rule": "TS012",
+   "text": "const c = @as(?*Completion, @ptrFromInt(@as(usize, @intCast(cqe.user_data)))) orelse continue;",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 1465,
+   "rule": "TS022",
+   "text": "fn callback(ud: ?*anyopaque, l: *Loop, c: *Completion, r: Result) CallbackAction {",
+   "verdict": "true"
+  },
+  {
+   "column": 17,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 166,
+   "rule": "TS023",
+   "text": "if (self.active == 0 and self.submissions.empty()) break;",
+   "verdict": "true"
+  },
+  {
+   "column": 17,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/watcher/tcp.zig",
+   "row": 556,
+   "rule": "TS023",
+   "text": "if (@hasField(@TypeOf(xev.backend), \"iocp\") and xev.backend == .iocp) {",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 312,
+   "rule": "TS024",
+   "text": "assert(c_cancel.state() == .dead and c.state() == .active);",
+   "verdict": "true"
+  },
+  {
+   "column": 15,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 337,
+   "rule": "TS025",
+   "text": "const next_ns = std.math.cast(",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 817,
+   "rule": "TS026",
+   "text": "return @intCast(res);",
+   "verdict": "true"
+  },
+  {
+   "column": 34,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 347,
+   "rule": "TS027",
+   "text": ".nsec = std.math.add(isize, self.cached_now.nsec, next_ns) catch",
+   "verdict": "true"
+  },
+  {
+   "column": 30,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/watcher/tcp.zig",
+   "row": 840,
+   "rule": "TS027",
+   "text": "var sent_queued: usize = 0;",
+   "verdict": "true"
+  },
+  {
+   "column": 23,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 384,
+   "rule": "TS028",
+   "text": "} else |_| {}",
+   "verdict": "true"
+  },
+  {
+   "column": 59,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 396,
+   "rule": "TS031",
+   "text": "// Setup the submission depending on the operation",
+   "verdict": "true"
+  },
+  {
+   "column": 12,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 1745,
+   "rule": "TS031",
+   "text": "// Read",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/queue_mpsc.zig",
+   "row": 83,
+   "rule": "TS031",
+   "text": "// Types",
+   "verdict": "true"
+  },
+  {
+   "column": 21,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/watcher/tcp.zig",
+   "row": 917,
+   "rule": "TS031",
+   "text": "// Close",
+   "verdict": "true"
+  },
+  {
+   "column": 7,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 13,
+   "rule": "TS032",
+   "text": "const noopCallback = looppkg.NoopCallback(@This());",
+   "verdict": "true"
+  },
+  {
+   "column": 16,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/watcher/tcp.zig",
+   "row": 299,
+   "rule": "TS032",
+   "text": "pub fn initFd(fdvalue: std.posix.pid_t) Self {",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 572,
+   "rule": "TS033",
+   "text": "c: *Completion,",
+   "verdict": "true"
+  },
+  {
+   "column": 28,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/watcher/tcp.zig",
+   "row": 263,
+   "rule": "TS035",
+   "text": "const FdType = if (builtin.os.tag == .windows)",
+   "verdict": "true"
+  },
+  {
+   "column": 17,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/watcher/tcp.zig",
+   "row": 716,
+   "rule": "TS035",
+   "text": "if (builtin.os.tag == .freebsd) return error.SkipZigTest;",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/queue.zig",
+   "row": 79,
+   "rule": "TS036",
+   "text": "try testing.expect(q.pop() == null);",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/queue.zig",
+   "row": 83,
+   "rule": "TS036",
+   "text": "try testing.expect(q.pop() == null);",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/queue.zig",
+   "row": 90,
+   "rule": "TS036",
+   "text": "try testing.expect(q.pop().? == &elems[0]);",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/queue.zig",
+   "row": 92,
+   "rule": "TS036",
+   "text": "try testing.expect(q.pop() == null);",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/queue.zig",
+   "row": 97,
+   "rule": "TS036",
+   "text": "try testing.expect(q.pop().? == &elems[0]);",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/queue.zig",
+   "row": 100,
+   "rule": "TS036",
+   "text": "try testing.expect(q.pop() == null);",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/queue_mpsc.zig",
+   "row": 96,
+   "rule": "TS036",
+   "text": "try testing.expect(q.pop() == null);",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/queue_mpsc.zig",
+   "row": 99,
+   "rule": "TS036",
+   "text": "try testing.expect(q.pop() == null);",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/queue_mpsc.zig",
+   "row": 105,
+   "rule": "TS036",
+   "text": "try testing.expect(q.pop().? == &elems[0]);",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/queue_mpsc.zig",
+   "row": 107,
+   "rule": "TS036",
+   "text": "try testing.expect(q.pop() == null);",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/queue_mpsc.zig",
+   "row": 112,
+   "rule": "TS036",
+   "text": "try testing.expect(q.pop().? == &elems[0]);",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/queue_mpsc.zig",
+   "row": 115,
+   "rule": "TS036",
+   "text": "try testing.expect(q.pop() == null);",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 478,
+   "rule": "TS037",
+   "text": ".send => |*v| switch (v.buffer) {",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/queue_mpsc.zig",
+   "row": 93,
+   "rule": "TS037",
+   "text": "var elems: [10]Elem = .{Elem{}} ** 10;",
+   "verdict": "true"
+  },
+  {
+   "column": 45,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 335,
+   "rule": "TS040",
+   "text": "const next_s = std.math.cast(isize, next_ms / std.time.ms_per_s) orelse",
+   "verdict": "true"
+  },
+  {
+   "column": 49,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/watcher/tcp.zig",
+   "row": 835,
+   "rule": "TS040",
+   "text": "try testing.expect(sent_unqueued < (send_buf.len / 10));",
+   "verdict": "true"
+  },
+  {
+   "column": 16,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/watcher/tcp.zig",
+   "row": 71,
+   "rule": "TS042",
+   "text": "pub fn initFd(fd: FdType) Self {",
+   "verdict": "true"
+  },
+  {
+   "column": 11,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 1413,
+   "rule": "TS043",
+   "text": "const testing = std.testing;",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 215,
+   "rule": "TS044",
+   "text": "pub const SubmitError = error{",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/queue_mpsc.zig",
+   "row": 86,
+   "rule": "TS044",
+   "text": "next: ?*Self = null,",
+   "verdict": "true"
+  },
+  {
+   "column": 16,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 1412,
+   "rule": "TS045",
+   "text": "const os = posix;",
+   "verdict": "false"
+  },
+  {
+   "column": 5,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 1741,
+   "rule": "TS046",
+   "text": "errdefer xev_posix.close(socket);",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/watcher/tcp.zig",
+   "row": 724,
+   "rule": "TS046",
+   "text": "defer loop.deinit();",
+   "verdict": "true"
+  },
+  {
+   "column": 30,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/backend/io_uring.zig",
+   "row": 1326,
+   "rule": "TS053",
+   "text": "var loop = try Loop.init(.{});",
+   "verdict": "true"
+  },
+  {
+   "column": 16,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/watcher/tcp.zig",
+   "row": 600,
+   "rule": "TS055",
+   "text": "}).callback);",
+   "verdict": "true"
+  },
+  {
+   "column": 16,
+   "corpus": "libxev",
+   "labelled": "session",
+   "path": "src/watcher/tcp.zig",
+   "row": 829,
+   "rule": "TS055",
+   "text": "}).callback);",
+   "verdict": "true"
+  },
+  {
+   "column": 36,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/d3d12.zig",
+   "row": 1582,
+   "rule": "TS001",
+   "text": "stage_buffer = try Buffer.init(device, &.{",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/d3d12.zig",
+   "row": 2678,
+   "rule": "TS002",
+   "text": "pub fn init(device: *Device, desc: *const sysgpu.RenderPipeline.Descriptor) !*RenderPipeline {",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/d3d12.zig",
+   "row": 3002,
+   "rule": "TS016",
+   "text": "try tracker.buffers.append(allocator, buffer);",
+   "verdict": "true"
+  },
+  {
+   "column": 74,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/d3d12.zig",
+   "row": 2548,
+   "rule": "TS019",
+   "text": "fn compile(module: *ShaderModule, entrypoint: [*:0]const u8, target: [*:0]const u8) !*c.ID3DBlob {",
+   "verdict": "true"
+  },
+  {
+   "column": 16,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/d3d12.zig",
+   "row": 1124,
+   "rule": "TS022",
+   "text": "pub fn init(",
+   "verdict": "true"
+  },
+  {
+   "column": 16,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/tools/gen_spirv_spec.zig",
+   "row": 682,
+   "rule": "TS022",
+   "text": "fn usageAndExit(file: std.fs.File, arg0: []const u8, code: u8) noreturn {",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/d3d12/conv.zig",
+   "row": 332,
+   "rule": "TS023",
+   "text": "if (usage.texture_binding or usage.storage_binding)",
+   "verdict": "true"
+  },
+  {
+   "column": 19,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/math/vec.zig",
+   "row": 68,
+   "rule": "TS025",
+   "text": "pub const minScalar = Shared.minScalar;",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/d3d12.zig",
+   "row": 1793,
+   "rule": "TS026",
+   "text": "return mip_level + (array_slice * texture.mip_level_count);",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/math/mat.zig",
+   "row": 623,
+   "rule": "TS027",
+   "text": "try testing.expect(usize, 8).eql(@sizeOf(math.Mat2x2h));",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/math/vec.zig",
+   "row": 592,
+   "rule": "TS027",
+   "text": "try testing.expect(usize, 4).eql(@sizeOf(math.Vec2h)); // WGSL AlignOf 4, SizeOf 4",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/d3d12.zig",
+   "row": 1549,
+   "rule": "TS028",
+   "text": "mem_allocator.destroyResource(resource.*) catch {};",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/d3d12.zig",
+   "row": 2292,
+   "rule": "TS030",
+   "text": "if (group.sampler_allocation) |allocation|",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/d3d12/conv.zig",
+   "row": 315,
+   "rule": "TS030",
+   "text": "if (usage.copy_src)",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/d3d12/conv.zig",
+   "row": 286,
+   "rule": "TS032",
+   "text": "var writeMask: c.INT = 0;",
+   "verdict": "true"
+  },
+  {
+   "column": 28,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/math/vec.zig",
+   "row": 29,
+   "rule": "TS033",
+   "text": "pub inline fn init(xs: Scalar, ys: Scalar) VecN {",
+   "verdict": "true"
+  },
+  {
+   "column": 27,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/math/vec.zig",
+   "row": 426,
+   "rule": "TS033",
+   "text": "pub inline fn dot(a: *const VecN, b: *const VecN) Scalar {",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/d3d12.zig",
+   "row": 1632,
+   "rule": "TS033",
+   "text": "offset: usize,",
+   "verdict": "true"
+  },
+  {
+   "column": 15,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/Audio.zig",
+   "row": 457,
+   "rule": "TS037",
+   "text": "const dst_index = frame_index * dst_channels;",
+   "verdict": "true"
+  },
+  {
+   "column": 28,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/Audio.zig",
+   "row": 123,
+   "rule": "TS038",
+   "text": "if (first_part >= self.count) {",
+   "verdict": "true"
+  },
+  {
+   "column": 43,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/d3d12.zig",
+   "row": 2004,
+   "rule": "TS038",
+   "text": "} else if (entry.sampler.type != .undefined) {",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/d3d12.zig",
+   "row": 2238,
+   "rule": "TS039",
+   "text": "if (layout_entry.buffer.type != .undefined) {",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/Audio.zig",
+   "row": 388,
+   "rule": "TS040",
+   "text": "const dst_frames = dst.len / dst_channels;",
+   "verdict": "true"
+  },
+  {
+   "column": 100,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/math/mat.zig",
+   "row": 1126,
+   "rule": "TS040",
+   "text": "try testing.expect(math.Vec4, math.vec4(0, 2, 1, 1)).eql(m.mulVec(&math.vec4(width_mid, top + (height / 2), 0, 1)));",
+   "verdict": "true"
+  },
+  {
+   "column": 18,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysaudio/conv.zig",
+   "row": 233,
+   "rule": "TS040",
+   "text": "const half = maxInt(DstType) / 2;",
+   "verdict": "true"
+  },
+  {
+   "column": 72,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/d3d12.zig",
+   "row": 1617,
+   "rule": "TS041",
+   "text": "pub fn getMappedRange(buffer: *Buffer, offset: usize, size: usize) !?*anyopaque {",
+   "verdict": "true"
+  },
+  {
+   "column": 15,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/d3d12.zig",
+   "row": 2679,
+   "rule": "TS043",
+   "text": "const d3d_device = device.d3d_device;",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/math/vec.zig",
+   "row": 253,
+   "rule": "TS044",
+   "text": "pub const add = Shared.add;",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/d3d12.zig",
+   "row": 2313,
+   "rule": "TS044",
+   "text": "manager: utils.Manager(PipelineLayout) = .{},",
+   "verdict": "true"
+  },
+  {
+   "column": 53,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/Audio.zig",
+   "row": 432,
+   "rule": "TS045",
+   "text": "const scaled_arr: [simd_vector_length]f32 = scaled_vec;",
+   "verdict": "true"
+  },
+  {
+   "column": 22,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/math/mat.zig",
+   "row": 903,
+   "rule": "TS045",
+   "text": "const expected = v;",
+   "verdict": "true"
+  },
+  {
+   "column": 22,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/math/mat.zig",
+   "row": 924,
+   "rule": "TS045",
+   "text": "const expected = v;",
+   "verdict": "true"
+  },
+  {
+   "column": 31,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/sysgpu/d3d12.zig",
+   "row": 1710,
+   "rule": "TS045",
+   "text": "const initial_state = read_state;",
+   "verdict": "true"
+  },
+  {
+   "column": 80,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/Audio.zig",
+   "row": 160,
+   "rule": "TS053",
+   "text": "return sysaudio.Context.init(@enumFromInt(field.value), allocator, .{});",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/math/mat.zig",
+   "row": 780,
+   "rule": "TS055",
+   "text": ")).eql(m.transpose());",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/math/mat.zig",
+   "row": 821,
+   "rule": "TS055",
+   "text": ")).eql(m);",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/math/mat.zig",
+   "row": 850,
+   "rule": "TS055",
+   "text": ")).eql(m);",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "mach",
+   "labelled": "session",
+   "path": "src/math/mat.zig",
+   "row": 877,
+   "rule": "TS055",
+   "text": ")).eql(m);",
+   "verdict": "true"
+  },
+  {
+   "column": 26,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/debug/Dwarf.zig",
+   "row": 1327,
+   "rule": "TS001",
+   "text": "FORM.indirect => parseFormValue(r, try r.takeLeb128(u64), format, endian, addr_size_bytes, implicit_const),",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/zig/AstGen.zig",
+   "row": 2261,
+   "rule": "TS001",
+   "text": "fn continueExpr(parent_gz: *GenZir, parent_scope: *Scope, node: Ast.Node.Index) InnerError!Zir.Inst.Ref {",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/zig/AstGen.zig",
+   "row": 8944,
+   "rule": "TS001",
+   "text": "fn unionInit(",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/aarch64/Select.zig",
+   "row": 12447,
+   "rule": "TS001",
+   "text": "fn homogeneousStructBaseType(zcu: *Zcu, loaded_struct: *const InternPool.LoadedStructType) ?FundamentalDataType {",
+   "verdict": "true"
+  },
+  {
+   "column": 43,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/llvm.zig",
+   "row": 3632,
+   "rule": "TS001",
+   "text": "const union_val = try o.lowerValueToInt(pt, llvm_int_ty, un.val);",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/process/Child.zig",
+   "row": 725,
+   "rule": "TS002",
+   "text": "fn spawnWindows(self: *ChildProcess) SpawnError!void {",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/zig/llvm/Builder.zig",
+   "row": 7542,
+   "rule": "TS002",
+   "text": "fn format(data: FormatData, w: *Writer) Writer.Error!void {",
+   "verdict": "true"
+  },
+  {
+   "column": 21,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/zig/llvm/Builder.zig",
+   "row": 5787,
+   "rule": "TS003",
+   "text": "pub fn atomicrmw(",
+   "verdict": "true"
+  },
+  {
+   "column": 23,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/zig/llvm/Builder.zig",
+   "row": 12288,
+   "rule": "TS003",
+   "text": "pub fn debugVectorType(",
+   "verdict": "true"
+  },
+  {
+   "column": 36,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/zig/llvm/Builder.zig",
+   "row": 12793,
+   "rule": "TS003",
+   "text": "fn debugCompositeTypeAssumeCapacity(",
+   "verdict": "true"
+  },
+  {
+   "column": 16,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/llvm.zig",
+   "row": 6283,
+   "rule": "TS003",
+   "text": "fn lowerTry(",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/cmac.zig",
+   "row": 1,
+   "rule": "TS004",
+   "text": "const std = @import(\"std\");",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/Thread.zig",
+   "row": 1824,
+   "rule": "TS005",
+   "text": "threadlocal var x: i32 = 1234;",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "test/behavior/basic.zig",
+   "row": 819,
+   "rule": "TS005",
+   "text": "extern var opaque_extern_var: opaque {};",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/compiler/resinator/parse.zig",
+   "row": 144,
+   "rule": "TS006",
+   "text": "while (true) {",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/riscv64/CodeGen.zig",
+   "row": 6230,
+   "rule": "TS006",
+   "text": "while (label_it.next()) |label| label.pending_relocs.deinit(func.gpa);",
+   "verdict": "true"
+  },
+  {
+   "column": 25,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/tls/Client.zig",
+   "row": 445,
+   "rule": "TS008",
+   "text": "if (handshake_state != .hello) return error.TlsUnexpectedMessage;",
+   "verdict": "true"
+  },
+  {
+   "column": 21,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/mem.zig",
+   "row": 1144,
+   "rule": "TS008",
+   "text": "while ((@intFromPtr(&p[i]) & (block_size - 1)) != 0) : (i += 1) {",
+   "verdict": "false"
+  },
+  {
+   "column": 25,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/aarch64/Select.zig",
+   "row": 2617,
+   "rule": "TS008",
+   "text": "switch (bits) {",
+   "verdict": "true"
+  },
+  {
+   "column": 45,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/aarch64/Select.zig",
+   "row": 6424,
+   "rule": "TS008",
+   "text": "65...128 => switch (dst_int_info.signedness) {",
+   "verdict": "true"
+  },
+  {
+   "column": 58,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/aarch64/Select.zig",
+   "row": 11218,
+   "rule": "TS008",
+   "text": ".storage = .{ .u64 = switch (size) {",
+   "verdict": "true"
+  },
+  {
+   "column": 25,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/link/MachO.zig",
+   "row": 1184,
+   "rule": "TS008",
+   "text": "if (self.base.comp.sysroot) |root| {",
+   "verdict": "true"
+  },
+  {
+   "column": 101,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/compiler/build_runner.zig",
+   "row": 1068,
+   "rule": "TS012",
+   "text": "try stderr.print(\" upper bound of {d} exceeded runner limit ({d})\", .{ s.max_rss, run.max_rss });",
+   "verdict": "true"
+  },
+  {
+   "column": 101,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/bit_set.zig",
+   "row": 135,
+   "rule": "TS012",
+   "text": "mask &= std.math.boolMask(MaskInt, value) >> @as(ShiftInt, @truncate(@as(usize, @bitSizeOf(MaskInt)) - @as(usize, end_bit)));",
+   "verdict": "true"
+  },
+  {
+   "column": 19,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/ecdsa.zig",
+   "row": 1208,
+   "rule": "TS012",
+   "text": ".{ .key = \"04fa92538cdc740368caf16480ff1304cebbbe59a46a7a84603726b9592d105be069df1c61b5974f27e7552f797de97cdb620e03a46da862e4b089bafbb80df8f055c8f47991b3a3ddb2b089aedb2f15841a6a5b5e14c1dc36b3c155c4f74d3409\", .msg = \"313233343030\", .sig = \"3065023100aa87ca22be8b05378eb1c71ef320ad746e1d3b628ba79b9859f741e082542a385502f25dbf55296c3a545e3872760ab702300eb10e5ab95f2f26a40700b1300fb8c3e754d5c453d9384ecce1daa38135a48a0a96c24efc2a76d00bde1d7aeedf7f6a\" },",
+   "verdict": "true"
+  },
+  {
+   "column": 101,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/llvm.zig",
+   "row": 2885,
+   "rule": "TS012",
+   "text": "try o.addByRefParamAttrs(&attributes, it.llvm_index - 1, alignment.toLlvm(), it.byval_attr, param_llvm_ty);",
+   "verdict": "true"
+  },
+  {
+   "column": 21,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/aarch64/Select.zig",
+   "row": 3653,
+   "rule": "TS016",
+   "text": "try isel.nav_relocs.append(gpa, switch (ip.indexToKey(ct_callee)) {",
+   "verdict": "true"
+  },
+  {
+   "column": 21,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/link/Elf.zig",
+   "row": 4234,
+   "rule": "TS016",
+   "text": "_ = try resolver.values.addOne(allocator);",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/link/MachO.zig",
+   "row": 1837,
+   "rule": "TS016",
+   "text": "try self.sections.ensureTotalCapacity(gpa, slice.len);",
+   "verdict": "true"
+  },
+  {
+   "column": 74,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/os/linux.zig",
+   "row": 1565,
+   "rule": "TS019",
+   "text": "pub fn linkat(oldfd: fd_t, oldpath: [*:0]const u8, newfd: fd_t, newpath: [*:0]const u8, flags: i32) usize {",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "test/behavior/cast.zig",
+   "row": 332,
+   "rule": "TS019",
+   "text": "const b: [*c]const [*c]const u8 = a;",
+   "verdict": "true"
+  },
+  {
+   "column": 16,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "test/behavior/eval.zig",
+   "row": 803,
+   "rule": "TS019",
+   "text": "const ptr: [*]const u8 = &c;",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "test/behavior/slice.zig",
+   "row": 634,
+   "rule": "TS019",
+   "text": "var ptr_z: [*:0]u8 = &array;",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/fs/test.zig",
+   "row": 173,
+   "rule": "TS022",
+   "text": "fn setupSymlinkAbsolute(target: []const u8, link: []const u8, flags: SymLinkFlags) !void {",
+   "verdict": "true"
+  },
+  {
+   "column": 19,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/zig/AstGen.zig",
+   "row": 11497,
+   "rule": "TS022",
+   "text": "fn appendErrorNode(",
+   "verdict": "true"
+  },
+  {
+   "column": 23,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/InternPool.zig",
+   "row": 172,
+   "rule": "TS022",
+   "text": "pub fn resolve(i: TrackedInst.Index, ip: *const InternPool) ?Zir.Inst.Index {",
+   "verdict": "true"
+  },
+  {
+   "column": 18,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/Thread/Mutex.zig",
+   "row": 43,
+   "rule": "TS023",
+   "text": "const Impl = if (builtin.mode == .Debug and !builtin.single_threaded)",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/os/linux/test.zig",
+   "row": 93,
+   "rule": "TS023",
+   "text": "if (builtin.cpu.arch == .riscv32 or builtin.cpu.arch.isLoongArch()) return error.SkipZigTest; // No fstatat, so the rest of the test is meaningless.",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/zig/AstGen.zig",
+   "row": 4881,
+   "rule": "TS023",
+   "text": "if (fn_block.isEmpty() or !fn_block.refIsNoReturn(block_result)) {",
+   "verdict": "true"
+  },
+  {
+   "column": 33,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/llvm.zig",
+   "row": 6736,
+   "rule": "TS023",
+   "text": "const libc_ret_ty = if (rt_int_bits == 128 and (target.os.tag == .windows and target.cpu.arch == .x86_64)) b: {",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/link/Dwarf.zig",
+   "row": 1643,
+   "rule": "TS023",
+   "text": "if (remaining_delta_line == 0 and remaining_op_advance == 0)",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/modes.zig",
+   "row": 38,
+   "rule": "TS024",
+   "text": "debug.assert(counter_size > 0 and counter_size <= block_length);",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/zig/AstGen.zig",
+   "row": 8806,
+   "rule": "TS024",
+   "text": "assert(bytes.len >= 2 and bytes[0] == '0' and bytes[1] == 'x'); // Validated by tokenizer",
+   "verdict": "true"
+  },
+  {
+   "column": 7,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/argon2.zig",
+   "row": 33,
+   "rule": "TS025",
+   "text": "const max_hash_len = 64;",
+   "verdict": "true"
+  },
+  {
+   "column": 15,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/llvm.zig",
+   "row": 5161,
+   "rule": "TS025",
+   "text": "const old_debug_location = self.wip.debug_location;",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/compiler/resinator/ico.zig",
+   "row": 121,
+   "rule": "TS026",
+   "text": "return @intCast(IconDir.res_header_byte_len + self.entries.len * Entry.res_byte_len);",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/benchmark.zig",
+   "row": 276,
+   "rule": "TS026",
+   "text": "return throughput;",
+   "verdict": "true"
+  },
+  {
+   "column": 12,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/compiler/resinator/ico.zig",
+   "row": 48,
+   "rule": "TS027",
+   "text": "var i: usize = 0;",
+   "verdict": "true"
+  },
+  {
+   "column": 95,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/compress/flate/Decompress.zig",
+   "row": 271,
+   "rule": "TS027",
+   "text": "fn streamInner(d: *Decompress, w: *Writer, limit: std.Io.Limit) (Error || Reader.StreamError)!usize {",
+   "verdict": "true"
+  },
+  {
+   "column": 30,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/debug.zig",
+   "row": 469,
+   "rule": "TS027",
+   "text": "threadlocal var panic_stage: usize = 0;",
+   "verdict": "true"
+  },
+  {
+   "column": 87,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/mem.zig",
+   "row": 1774,
+   "rule": "TS027",
+   "text": "pub fn containsAtLeastScalar2(comptime T: type, list: []const T, element: T, minimum: usize) bool {",
+   "verdict": "true"
+  },
+  {
+   "column": 53,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/os/linux.zig",
+   "row": 2307,
+   "rule": "TS027",
+   "text": "pub fn fremovexattr(fd: usize, name: [*:0]const u8) usize {",
+   "verdict": "true"
+  },
+  {
+   "column": 54,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/link/Elf.zig",
+   "row": 4069,
+   "rule": "TS027",
+   "text": "const buffer = try allocator.alloc(u8, math.cast(usize, size) orelse return error.Overflow);",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/compiler/build_runner.zig",
+   "row": 873,
+   "rule": "TS028",
+   "text": "ttyconf.setColor(w, .bold) catch {};",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/tls/Client.zig",
+   "row": 1303,
+   "rule": "TS028",
+   "text": "inline for (@typeInfo(@TypeOf(secrets)).@\"struct\".fields) |field| w.print(\"{s}\" ++",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/debug.zig",
+   "row": 792,
+   "rule": "TS028",
+   "text": "tty_config.setColor(writer, .reset) catch {};",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/link/MachO.zig",
+   "row": 4853,
+   "rule": "TS028",
+   "text": "task.setCurrProtection(address, buf.len, curr_prot) catch {};",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/bcrypt.zig",
+   "row": 688,
+   "rule": "TS030",
+   "text": "if (hash_result.salt.len != salt_length or hash_result.hash.len != dk_length)",
+   "verdict": "true"
+  },
+  {
+   "column": 25,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/zig/llvm/Builder.zig",
+   "row": 9917,
+   "rule": "TS030",
+   "text": "if (@intFromEnum(instruction_index) > params_len)",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/bit_set.zig",
+   "row": 1239,
+   "rule": "TS031",
+   "text": "/// determines which bits should be visited",
+   "verdict": "true"
+  },
+  {
+   "column": 54,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/elf.zig",
+   "row": 1620,
+   "rule": "TS031",
+   "text": "/// Deprecated, use `@intFromEnum(std.elf.CLASS.NUM)`",
+   "verdict": "true"
+  },
+  {
+   "column": 12,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/math/big/int.zig",
+   "row": 3576,
+   "rule": "TS031",
+   "text": "// b1 > b0.",
+   "verdict": "true"
+  },
+  {
+   "column": 24,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/llvm.zig",
+   "row": 5586,
+   "rule": "TS031",
+   "text": "// meanwhile, ignore the write rather than stomping over valid bits.",
+   "verdict": "true"
+  },
+  {
+   "column": 12,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/ml_dsa.zig",
+   "row": 503,
+   "rule": "TS032",
+   "text": "fn makeHintVec(w0mcs2pct0: Self, w1: Self, comptime gamma2: u32) struct { hint: Self, pop: u32 } {",
+   "verdict": "true"
+  },
+  {
+   "column": 4,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/riscv64/CodeGen.zig",
+   "row": 8019,
+   "rule": "TS032",
+   "text": "fn airShuffleOne(func: *Func, inst: Air.Inst.Index) !void {",
+   "verdict": "true"
+  },
+  {
+   "column": 16,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/ml_kem.zig",
+   "row": 1307,
+   "rule": "TS033",
+   "text": "fn add(a: Self, b: Self) Self {",
+   "verdict": "true"
+  },
+  {
+   "column": 19,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/os/linux.zig",
+   "row": 968,
+   "rule": "TS033",
+   "text": "pub fn pivot_root(new_root: [*:0]const u8, put_old: [*:0]const u8) usize {",
+   "verdict": "true"
+  },
+  {
+   "column": 70,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/zig/WindowsSdk.zig",
+   "row": 283,
+   "rule": "TS033",
+   "text": "fn getString(reg: RegistryWtf16Le, allocator: std.mem.Allocator, subkey_wtf16le: [:0]const u16, value_name_wtf16le: [:0]const u16) error{ OutOfMemory, ValueNameNotFound, NotAString, StringNotFound }![]const u16 {",
+   "verdict": "true"
+  },
+  {
+   "column": 31,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/math/big/int.zig",
+   "row": 4594,
+   "rule": "TS034",
+   "text": "fn testOneShiftCaseNoAliasing(func: fn ([]Limb, []const Limb, usize) usize, case: Case) !void {",
+   "verdict": "true"
+  },
+  {
+   "column": 29,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/math/big/int.zig",
+   "row": 4611,
+   "rule": "TS034",
+   "text": "fn testOneShiftCaseAliasing(func: fn ([]Limb, []const Limb, usize) usize, case: Case, shift_direction: isize) !void {",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/os/linux.zig",
+   "row": 75,
+   "rule": "TS034",
+   "text": "func: *const fn (arg: usize) callconv(.c) u8,",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/link/Elf.zig",
+   "row": 1705,
+   "rule": "TS035",
+   "text": "if (build_options.skip_non_native and builtin.object_format != .elf) {",
+   "verdict": "true"
+  },
+  {
+   "column": 49,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "test/behavior/cast.zig",
+   "row": 606,
+   "rule": "TS035",
+   "text": "if (builtin.zig_backend == .stage2_llvm and builtin.cpu.arch == .hexagon) return error.SkipZigTest;",
+   "verdict": "true"
+  },
+  {
+   "column": 52,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/json/scanner_test.zig",
+   "row": 163,
+   "rule": "TS036",
+   "text": "try std.testing.expectError(error.SyntaxError, scanner.next());",
+   "verdict": "true"
+  },
+  {
+   "column": 33,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/mem.zig",
+   "row": 2534,
+   "rule": "TS036",
+   "text": "try testing.expect(eql(u16, it16.next().?, std.unicode.utf8ToUtf16LeStringLiteral(\"a\")));",
+   "verdict": "true"
+  },
+  {
+   "column": 39,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/mem.zig",
+   "row": 2715,
+   "rule": "TS036",
+   "text": "try testing.expectEqualSlices(u8, it.next().?, \"b\");",
+   "verdict": "true"
+  },
+  {
+   "column": 40,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/mem.zig",
+   "row": 2912,
+   "rule": "TS036",
+   "text": "try testing.expectEqualSlices(u16, it16.next().?, std.unicode.utf8ToUtf16LeStringLiteral(\"a\"));",
+   "verdict": "true"
+  },
+  {
+   "column": 43,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/mem.zig",
+   "row": 3056,
+   "rule": "TS036",
+   "text": "try testing.expectEqualSlices(u8, it.next().?, \"a\");",
+   "verdict": "true"
+  },
+  {
+   "column": 20,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/aarch64/Select.zig",
+   "row": 409,
+   "rule": "TS036",
+   "text": "assert(isel.active_loops.pop().?.inst(isel) == air_inst_index);",
+   "verdict": "true"
+  },
+  {
+   "column": 23,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/pcurves/p384/scalar.zig",
+   "row": 107,
+   "rule": "TS037",
+   "text": "pub fn equivalent(a: Scalar, b: Scalar) bool {",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/math/big/int_test.zig",
+   "row": 43,
+   "rule": "TS037",
+   "text": "var a = try Managed.initSet(testing.allocator, -10);",
+   "verdict": "true"
+  },
+  {
+   "column": 33,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/aarch64/Select.zig",
+   "row": 9360,
+   "rule": "TS037",
+   "text": ".ra => |ra| isel.lockReg(ra),",
+   "verdict": "true"
+  },
+  {
+   "column": 27,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/compress/flate/Decompress.zig",
+   "row": 469,
+   "rule": "TS038",
+   "text": "if (remaining >= length) {",
+   "verdict": "true"
+  },
+  {
+   "column": 21,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/aarch64/Select.zig",
+   "row": 1173,
+   "rule": "TS038",
+   "text": "if (!ty.isRuntimeFloat()) {",
+   "verdict": "true"
+  },
+  {
+   "column": 26,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/sparc64/CodeGen.zig",
+   "row": 3990,
+   "rule": "TS038",
+   "text": "if (abi_size <= 8) {",
+   "verdict": "true"
+  },
+  {
+   "column": 45,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/link/Dwarf.zig",
+   "row": 1398,
+   "rule": "TS038",
+   "text": ".register => |regs| if (regs[0] != regs[1]) {",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/hash/benchmark.zig",
+   "row": 376,
+   "rule": "TS039",
+   "text": "if (std.mem.eql(u8, args[i], \"--mode\")) {",
+   "verdict": "true"
+  },
+  {
+   "column": 17,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/wasm/CodeGen.zig",
+   "row": 6107,
+   "rule": "TS039",
+   "text": "const mul = if (wasm_bits == 32) blk: {",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/link/Elf.zig",
+   "row": 2392,
+   "rule": "TS039",
+   "text": "if (flags & elf.SHF_EXECINSTR != 0) {",
+   "verdict": "true"
+  },
+  {
+   "column": 50,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/compiler/build_runner.zig",
+   "row": 1038,
+   "rule": "TS040",
+   "text": "try stderr.print(\" {d}ms\", .{ns / std.time.ns_per_ms});",
+   "verdict": "true"
+  },
+  {
+   "column": 25,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/Io/Writer.zig",
+   "row": 1751,
+   "rule": "TS040",
+   "text": ".binary => @min(log2 / 10, mags_iec.len - 1),",
+   "verdict": "true"
+  },
+  {
+   "column": 27,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/ff.zig",
+   "row": 851,
+   "rule": "TS040",
+   "text": "const half_bits = @typeInfo(Limb).int.bits / 2;",
+   "verdict": "true"
+  },
+  {
+   "column": 90,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/os/linux.zig",
+   "row": 2557,
+   "rule": "TS040",
+   "text": "return syscall4(.signalfd4, @as(usize, @bitCast(@as(isize, fd))), @intFromPtr(mask), NSIG / 8, flags);",
+   "verdict": "true"
+  },
+  {
+   "column": 20,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/riscv64/CodeGen.zig",
+   "row": 6086,
+   "rule": "TS040",
+   "text": "extra_i += (constraint.len + name.len + (2 + 3)) / 4;",
+   "verdict": "true"
+  },
+  {
+   "column": 29,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/x86_64/encoder.zig",
+   "row": 2214,
+   "rule": "TS041",
+   "text": "fn next(as: *Assembler) ParseError!?ParseResult {",
+   "verdict": "true"
+  },
+  {
+   "column": 11,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/Thread.zig",
+   "row": 405,
+   "rule": "TS042",
+   "text": "pub const Id = switch (native_os) {",
+   "verdict": "true"
+  },
+  {
+   "column": 11,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/aegis.zig",
+   "row": 673,
+   "rule": "TS042",
+   "text": "pub const Aegis128LMac = AegisMac(Aegis128L_256);",
+   "verdict": "true"
+  },
+  {
+   "column": 8,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/benchmark.zig",
+   "row": 110,
+   "rule": "TS042",
+   "text": "pub fn benchmarkMac(comptime Mac: anytype, comptime bytes: comptime_int) !u64 {",
+   "verdict": "true"
+  },
+  {
+   "column": 8,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/unicode.zig",
+   "row": 1054,
+   "rule": "TS042",
+   "text": "pub fn utf16LeToUtf8(utf8: []u8, utf16le: []const u16) Utf16LeToUtf8Error!usize {",
+   "verdict": "true"
+  },
+  {
+   "column": 4,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/link/MachO.zig",
+   "row": 4329,
+   "rule": "TS042",
+   "text": "fn inferSdkVersion(comp: *Compilation, sdk_layout: SdkLayout) ?std.SemanticVersion {",
+   "verdict": "true"
+  },
+  {
+   "column": 15,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/riscv64/CodeGen.zig",
+   "row": 7605,
+   "rule": "TS043",
+   "text": "const order = extra.ordering();",
+   "verdict": "false"
+  },
+  {
+   "column": 11,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/link/Coff.zig",
+   "row": 1921,
+   "rule": "TS043",
+   "text": "const comp = zcu.comp;",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/Thread.zig",
+   "row": 821,
+   "rule": "TS044",
+   "text": "handle: ThreadHandle,",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/kangarootwelve.zig",
+   "row": 990,
+   "rule": "TS044",
+   "text": "buffer: [chunk_size]u8,",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/zig/llvm/Builder.zig",
+   "row": 7077,
+   "rule": "TS044",
+   "text": "pub const Prefixed = struct {",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "test/behavior/optional.zig",
+   "row": 349,
+   "rule": "TS044",
+   "text": "const Foo = struct {",
+   "verdict": "true"
+  },
+  {
+   "column": 21,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/25519/scalar.zig",
+   "row": 263,
+   "rule": "TS045",
+   "text": "const t60 = t17;",
+   "verdict": "true"
+  },
+  {
+   "column": 23,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/25519/scalar.zig",
+   "row": 403,
+   "rule": "TS045",
+   "text": "const qdiv2 = z23;",
+   "verdict": "true"
+  },
+  {
+   "column": 20,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/25519/scalar.zig",
+   "row": 644,
+   "rule": "TS045",
+   "text": "const q0 = z00;",
+   "verdict": "true"
+  },
+  {
+   "column": 23,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/25519/scalar.zig",
+   "row": 780,
+   "rule": "TS045",
+   "text": "const qmul0 = t010;",
+   "verdict": "true"
+  },
+  {
+   "column": 28,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/salsa20.zig",
+   "row": 69,
+   "rule": "TS045",
+   "text": "const start2 = diag2;",
+   "verdict": "true"
+  },
+  {
+   "column": 15,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/unicode.zig",
+   "row": 2142,
+   "rule": "TS045",
+   "text": "const L = utf8ToUtf16LeStringLiteral;",
+   "verdict": "true"
+  },
+  {
+   "column": 48,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "test/behavior/cast.zig",
+   "row": 2624,
+   "rule": "TS045",
+   "text": "const wider: @Vector(2, f64) = vec;",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/math/big/int_test.zig",
+   "row": 1752,
+   "rule": "TS046",
+   "text": "defer b.deinit();",
+   "verdict": "true"
+  },
+  {
+   "column": 9,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/InternPool.zig",
+   "row": 3456,
+   "rule": "TS046",
+   "text": "defer if (flags.status == .field_types_wip) {",
+   "verdict": "true"
+  },
+  {
+   "column": 21,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/aarch64/Select.zig",
+   "row": 6848,
+   "rule": "TS046",
+   "text": "defer name_lock.unlock(isel);",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "doc/langref/test_multidimensional_arrays.zig",
+   "row": 21,
+   "rule": "TS047",
+   "text": "if (row_index == column_index) {",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/math/big/int_test.zig",
+   "row": 3702,
+   "rule": "TS047",
+   "text": "if (@typeInfo(Limb).int.bits == 64) {",
+   "verdict": "true"
+  },
+  {
+   "column": 8,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/Random/benchmark.zig",
+   "row": 124,
+   "rule": "TS048",
+   "text": "pub fn main() !void {",
+   "verdict": "true"
+  },
+  {
+   "column": 21,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "test/behavior/eval.zig",
+   "row": 1200,
+   "rule": "TS049",
+   "text": "comptime assert(&a == &a);",
+   "verdict": "true"
+  },
+  {
+   "column": 14,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "test/behavior/cast.zig",
+   "row": 332,
+   "rule": "TS051",
+   "text": "const b: [*c]const [*c]const u8 = a;",
+   "verdict": "true"
+  },
+  {
+   "column": 21,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "test/behavior/pointers.zig",
+   "row": 243,
+   "rule": "TS051",
+   "text": "try expect(c_ptr.*.* == 'a');",
+   "verdict": "true"
+  },
+  {
+   "column": 21,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "test/behavior/slice.zig",
+   "row": 857,
+   "rule": "TS051",
+   "text": "try expectEqual(*const [*]const u8, @TypeOf(&const_ptr_const_slice.ptr));",
+   "verdict": "true"
+  },
+  {
+   "column": 37,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/Thread.zig",
+   "row": 1808,
+   "rule": "TS053",
+   "text": "const thread = try Thread.spawn(.{}, testThreadIdFn, .{&thread_current_id});",
+   "verdict": "true"
+  },
+  {
+   "column": 29,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/crypto/kangarootwelve.zig",
+   "row": 1868,
+   "rule": "TS053",
+   "text": "var hasher = KT128.init(.{});",
+   "verdict": "true"
+  },
+  {
+   "column": 65,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/fs/test.zig",
+   "row": 1935,
+   "rule": "TS053",
+   "text": "try ctx.dir.copyFile(file_path, ctx.dir, copy_path, .{});",
+   "verdict": "true"
+  },
+  {
+   "column": 36,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/tar/test.zig",
+   "row": 477,
+   "rule": "TS053",
+   "text": "var root2 = std.testing.tmpDir(.{});",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/compiler/resinator/res.zig",
+   "row": 831,
+   "rule": "TS055",
+   "text": "));",
+   "verdict": "true"
+  },
+  {
+   "column": 32,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "lib/std/debug.zig",
+   "row": 1578,
+   "rule": "TS055",
+   "text": "}, stderr, tty_config) catch break :trace;",
+   "verdict": "true"
+  },
+  {
+   "column": 6,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/codegen/riscv64/CodeGen.zig",
+   "row": 825,
+   "rule": "TS055",
+   "text": "}));",
+   "verdict": "true"
+  },
+  {
+   "column": 47,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "src/link/Dwarf.zig",
+   "row": 3129,
+   "rule": "TS055",
+   "text": "}, &nav, inst_info.file, &decl);",
+   "verdict": "true"
+  },
+  {
+   "column": 12,
+   "corpus": "zig",
+   "labelled": "session",
+   "path": "test/behavior/cast.zig",
+   "row": 1498,
+   "rule": "TS057",
+   "text": "fn myCallback(cstr: ?[*:0]const u8) callconv(.c) void {",
+   "verdict": "true"
+  },
+  {
+   "column": 5,
+   "corpus": "cargo",
+   "labelled": "session",
+   "path": "tests/testsuite/script/rustc_fixtures/fence-indented-mismatch.rs",
+   "row": 9,
+   "rule": "TS026",
+   "text": "---x",
+   "verdict": "true"
+  },
+  {
+   "column": 4,
+   "corpus": "cargo",
+   "labelled": "session",
+   "path": "tests/testsuite/script/rustc_fixtures/infostring-dot-leading.rs",
+   "row": 5,
+   "rule": "TS031",
+   "text": "// infostrings cannot have leading dots",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "cargo",
+   "labelled": "session",
+   "path": "tests/testsuite/script/rustc_fixtures/fence-indented-mismatch.rs",
+   "row": 1,
+   "rule": "TS032",
+   "text": "---cargo",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "cargo",
+   "labelled": "session",
+   "path": "tests/testsuite/script/rustc_fixtures/fence-unclosed-3.rs",
+   "row": 1,
+   "rule": "TS032",
+   "text": "----cargo",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "cargo",
+   "labelled": "session",
+   "path": "tests/testsuite/script/rustc_fixtures/infostring-comma.rs",
+   "row": 1,
+   "rule": "TS032",
+   "text": "---cargo,clippy",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "cargo",
+   "labelled": "session",
+   "path": "tests/testsuite/script/rustc_fixtures/location-after-tokens.rs",
+   "row": 1,
+   "rule": "TS032",
+   "text": "#![feature(frontmatter)]",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "rust-analyzer",
+   "labelled": "session",
+   "path": "crates/parser/test_data/lexer/ok/keywords.rs",
+   "row": 3,
+   "rule": "TS005",
+   "text": "static mut type ref let else move return",
+   "verdict": "false"
+  },
+  {
+   "column": 7,
+   "corpus": "rust-analyzer",
+   "labelled": "session",
+   "path": "crates/syntax/test_data/parser/validation/0046_mutable_const_item.rs",
+   "row": 1,
+   "rule": "TS005",
+   "text": "const mut FOO: () = ();",
+   "verdict": "false"
+  },
+  {
+   "column": 1,
+   "corpus": "rust-analyzer",
+   "labelled": "session",
+   "path": "crates/parser/test_data/parser/err/0044_item_modifiers.rs",
+   "row": 1,
+   "rule": "TS019",
+   "text": "unsafe async fn foo() {}",
+   "verdict": "true"
+  },
+  {
+   "column": 7,
+   "corpus": "rust-analyzer",
+   "labelled": "session",
+   "path": "crates/parser/test_data/parser/ok/0068_item_modifiers.rs",
+   "row": 4,
+   "rule": "TS019",
+   "text": "const unsafe fn foo() {}",
+   "verdict": "true"
+  },
+  {
+   "column": 21,
+   "corpus": "rust-analyzer",
+   "labelled": "session",
+   "path": "crates/syntax/test_data/parser/fuzz-failures/0000.rs",
+   "row": 46,
+   "rule": "TS024",
+   "text": "assert!(",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "django",
+   "labelled": "session",
+   "path": "django/views/templates/i18n_catalog.js",
+   "row": 7,
+   "rule": "TS029",
+   "text": "{% if plural %}",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "django",
+   "labelled": "session",
+   "path": "django/views/templates/i18n_catalog.js",
+   "row": 13,
+   "rule": "TS029",
+   "text": "return v;",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "django",
+   "labelled": "session",
+   "path": "django/views/templates/i18n_catalog.js",
+   "row": 17,
+   "rule": "TS029",
+   "text": "django.pluralidx = function(count) { return (count == 1) ? 0 : 1; };",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "django",
+   "labelled": "session",
+   "path": "django/views/templates/i18n_catalog.js",
+   "row": 23,
+   "rule": "TS029",
+   "text": "{% if catalog_str %}",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "django",
+   "labelled": "session",
+   "path": "django/views/templates/i18n_catalog.js",
+   "row": 27,
+   "rule": "TS029",
+   "text": "}",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "django",
+   "labelled": "session",
+   "path": "django/views/templates/i18n_catalog.js",
+   "row": 32,
+   "rule": "TS029",
+   "text": "const value = django.catalog[msgid];",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "django",
+   "labelled": "session",
+   "path": "django/views/templates/i18n_catalog.js",
+   "row": 41,
+   "rule": "TS029",
+   "text": "const value = django.catalog[singular];",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "django",
+   "labelled": "session",
+   "path": "django/views/templates/i18n_catalog.js",
+   "row": 55,
+   "rule": "TS029",
+   "text": "}",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "django",
+   "labelled": "session",
+   "path": "django/views/templates/i18n_catalog.js",
+   "row": 64,
+   "rule": "TS029",
+   "text": "return value;",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "django",
+   "labelled": "session",
+   "path": "django/views/templates/i18n_catalog.js",
+   "row": 72,
+   "rule": "TS029",
+   "text": "}",
+   "verdict": "true"
+  },
+  {
+   "column": 1,
+   "corpus": "django",
+   "labelled": "session",
+   "path": "django/views/templates/i18n_catalog.js",
+   "row": 86,
+   "rule": "TS029",
+   "text": "}",
+   "verdict": "true"
+  },
+  {
+   "column": 13,
+   "corpus": "rust-analyzer",
+   "labelled": "session",
+   "path": "crates/parser/test_data/parser/inline/ok/record_pat_field_list.rs",
+   "row": 3,
+   "rule": "TS037",
+   "text": "let S { f, ref mut g } = ();",
+   "verdict": "true"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+extend-exclude = ["corpus/**", "tests/fixtures/**"]
+extend-select = [
+    "TS022",
+    "TS026",
+    "TS027",
+    "TS032",
+    "TS033",
+    "TS037",
+    "TS040",
+    "TS042",
+    "TS043",
+    "TS044",
+    "TS045",
+    "TS046",
+    "TS048",
+    "TS049",
+    "TS054",
+    "TS055",
+    "TS059",
+    "TS063",
+]
+
+[extend-per-file-ignores]
+"editors/vscode/src/extension.ts" = ["TS005"]

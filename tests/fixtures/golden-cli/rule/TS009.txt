@@ -1,0 +1,16 @@
+TS009 no-bare-except
+
+An except clause names the errors it handles, so an unrelated failure is not swallowed with them.
+
+languages: python
+severity: warning
+default: on
+group: stable
+go: Go does not have exception handlers.
+javascript: A catch clause in JavaScript cannot name the type of the exception.
+odin: Odin does not have exception handlers. A procedure returns an error value.
+rust: Rust does not have exception handlers.
+typescript: A catch clause in TypeScript cannot name the type of the exception.
+zig: Zig does not have exception handlers. A function returns an error union.
+
+TigerStyle: "All errors must be handled. An analysis of production failures in distributed data-intensive systems found that the majority of catastrophic failures could have been prevented by simple testing of error handling code."

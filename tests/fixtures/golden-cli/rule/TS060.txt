@@ -1,0 +1,10 @@
+TS060 short-flag-argument
+
+A command invocation in source spells out long-form flags so a reader does not have to decode single letters.
+
+languages: go javascript odin python rust typescript zig
+severity: info
+default: opt-in
+group: stable
+
+TigerStyle: "Use long form arguments in scripts: `--force`, not `-f`. Single letter flags are for interactive usage."

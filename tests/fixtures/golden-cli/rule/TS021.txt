@@ -1,0 +1,17 @@
+TS021 no-goto
+
+Control flow is structured, so a reader follows it without a map of the labels.
+
+languages: go
+severity: error
+default: on
+group: stable
+javascript: JavaScript does not have a goto statement. A label can only be used with break and continue.
+odin: Odin does not have a goto statement. A label can only be used with break and continue.
+python: Python does not have a goto statement or labels.
+rust: Rust does not have a goto statement. A label can only be used with break and continue in the block or loop that it names.
+typescript: TypeScript does not have a goto statement. A label can only be used with break and continue.
+zig: Zig does not have a goto statement. A label can only be used with break and continue in the block, loop or switch that it names.
+
+TigerStyle: "Use only very simple, explicit control flow for clarity."
+NASA P10 Rule 1: "Restrict all code to very simple control flow constructs" and "do not use goto statements, setjmp or longjmp constructs, and direct or indirect recursion."

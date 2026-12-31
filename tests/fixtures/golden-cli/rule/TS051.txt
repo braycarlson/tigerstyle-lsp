@@ -1,0 +1,13 @@
+TS051 pointer-depth
+
+A pointer points at a value rather than at another pointer, so every access is one dereference a reader can follow.
+
+languages: go odin rust zig
+severity: warning
+default: opt-in
+group: stable
+javascript: JavaScript does not have pointer types.
+python: Python does not have pointer types.
+typescript: TypeScript does not have pointer types.
+
+NASA P10 Rule 9: "The use of pointers should be restricted. Specifically, no more than one level of dereferencing is allowed."

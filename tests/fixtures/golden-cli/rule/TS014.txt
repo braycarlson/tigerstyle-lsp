@@ -1,0 +1,13 @@
+TS014 no-nested-functions
+
+A function is declared at the top level rather than inside another function, so the call graph stays flat.
+
+languages: javascript odin python rust typescript
+severity: warning
+default: opt-in
+group: stable
+go: Go does not have nested named functions. A function literal is reported by TS015.
+zig: Zig does not have nested functions. A function can only be declared in a container, such as a struct.
+
+TigerStyle: "Use only very simple, explicit control flow for clarity."
+NASA P10 Rule 1: "Restrict all code to very simple control flow constructs [...]."

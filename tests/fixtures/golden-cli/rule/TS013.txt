@@ -1,0 +1,15 @@
+TS013 no-global-statement
+
+A function does not rebind module state, so its effects stay in its return value.
+
+languages: javascript python typescript
+severity: warning
+default: on
+group: stable
+go: Go does not have a global statement.
+odin: Odin does not have a global statement.
+rust: Rust does not have a global statement.
+zig: Zig does not have a global statement.
+
+TigerStyle: "Declare variables at the smallest possible scope, and minimize the number of variables in scope, to reduce the probability that variables are misused."
+NASA P10 Rule 6: "Data objects must be declared at the smallest possible level of scope."

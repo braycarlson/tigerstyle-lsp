@@ -1,0 +1,14 @@
+TS030 if-braces
+
+A branch that spans more than one line carries braces, so a later statement cannot join the body by accident.
+
+languages: javascript typescript zig
+severity: warning
+default: on
+group: stable
+go: Go requires braces around the body of an if statement.
+odin: In Odin, a body without braces must follow do on the same line.
+python: Python uses indentation instead of braces.
+rust: Rust requires braces around the body of an if expression.
+
+TigerStyle: "Add braces to the `if` statement unless it fits on a single line for consistency and defense in depth against "goto fail;" bugs."
